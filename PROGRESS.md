@@ -17,3 +17,11 @@
   - Deduplicated redundant `GCA_`/`GCF_` assembly pairs and fixed country-level filtering for West Africa.
   - Filtered out low-identity (<60%) cross-pilin paralogs (`workflow/scripts/refine_phase1.py`) to compute true ortholog presence and cluster-weighted conservation.
   - Exported Conda environment (`envs/spaa_local.yml`) and pushed all scripts, logs, and refined Gate 1 reports to `main`.
+
+### Phase 1 Final Executive Summary — 2026-12-14
+- **Completed:**
+  - Compiled `results/P1/PHASE1_SUMMARY.md` summarizing the 1,923 -> 1,918 -> 1,265 QC/deduplication funnel, ortholog conservation (`93.98%` for SpaA across 71 clusters), `tox+`/`tox-` stratification (`78.35%` in `tox-`), `+0.55%` SpaD overlap analysis, and the West Africa/Nigeria sequencing gap.
+  - Committed and pushed final Phase 1 documentation to GitHub (`main`).
+- **Next Session (Tomorrow — Phase 2: Map the Protein):**
+  - Confirm Gate 1 sign-off in `docs/decisions.md`.
+  - Map SpaA mature boundaries (SignalP 6.0 / LPXTG anchor), internal isopeptide/disulfide/Ca2+ structural constraints (`3HR6`/`3HTL`), and K190 inter-subunit pilus junctions to isolate exposed B-cell/T-cell target regions.
