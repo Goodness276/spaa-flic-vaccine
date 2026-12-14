@@ -1,0 +1,22 @@
+name: spaa
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - trimal
+  - biopython
+  - iqtree
+  - mafft
+  - blast
+  - matplotlib
+  - pandas
+  - pyyaml
+  - mmseqs2
+  - scipy
+  - seaborn
+  - python=3.11
+  - tabulate
+  - numpy
+  - ncbi-datasets-cli
+prefix: /home/prof/miniconda3/envs/spaa

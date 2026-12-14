@@ -10,3 +10,10 @@
   - Generated `results/P1/gate1_report.md` and `results/P1/gate1_summary.tsv`.
 - **Next Actions:**
   - Review `results/P1/gate1_report.md` with supervisor to confirm Gate 1 decision before starting Phase 2 (Protein Surface Mapping).
+
+### Phase 1 Refinement & GitHub Sync — 2026-12-14
+- **Completed:**
+  - Connected repository to GitHub (`https://github.com/Goodness276/spaa-flic-vaccine.git`).
+  - Deduplicated redundant `GCA_`/`GCF_` assembly pairs and fixed country-level filtering for West Africa.
+  - Filtered out low-identity (<60%) cross-pilin paralogs (`workflow/scripts/refine_phase1.py`) to compute true ortholog presence and cluster-weighted conservation.
+  - Exported Conda environment (`envs/spaa_local.yml`) and pushed all scripts, logs, and refined Gate 1 reports to `main`.
