@@ -1,0 +1,9 @@
+.env
+*.lock*
+.~lock.*
+__pycache__/
+*.pyc
+data/raw/
+results/P1/blast_db/
+results/P1/refined/tmp_*/
+results/P1/genome_metadata_*.tsv
