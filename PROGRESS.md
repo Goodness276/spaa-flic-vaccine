@@ -33,3 +33,6 @@
   - Created `config/config.yaml` locking reference IDs (`Q6NF81`, `3HR6`, `3HTL`, `7K7F`, `3V47`) and Gate 1–4 thresholds.
 - **Next Actions:**
   - Begin **Phase 2 (Map the Protein)**: fetch `3HR6`, `3HTL`, `7K7F`, and `3V47`, map mature boundaries (`53–486`) and `K190` inter-subunit junctions, and compute pilus surface exposure.
+
+### Documentation Sync — 2026-12-15
+- **Completed:** Created `README.md` synchronized with `PROGRESS.md`, `config/config.yaml`, `docs/decisions.md`, and `results/P1/PHASE1_SUMMARY.md`.
