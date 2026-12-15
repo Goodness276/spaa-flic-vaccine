@@ -36,3 +36,6 @@
 
 ### Documentation Sync — 2026-12-15
 - **Completed:** Created `README.md` synchronized with `PROGRESS.md`, `config/config.yaml`, `docs/decisions.md`, and `results/P1/PHASE1_SUMMARY.md`.
+
+### Phase 0 Hardware & Environment Baseline — 2026-12-15
+- **Completed:** Exported `envs/spaa_local.yml` and logged local CPU/RAM/GPU hardware baseline in `docs/environment_baseline.md`.
