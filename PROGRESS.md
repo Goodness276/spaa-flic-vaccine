@@ -39,3 +39,9 @@
 
 ### Phase 0 Hardware & Environment Baseline — 2026-12-15
 - **Completed:** Exported `envs/spaa_local.yml` and logged local CPU/RAM/GPU hardware baseline in `docs/environment_baseline.md`.
+
+### Phase 0 Close-Out & Phase 1 Supplementary Metadata — 2026-12-15
+- **Completed:**
+  - Exported exact version-pinned Conda environment lockfile (`envs/spaa_pinned.yml`) and logged external DTU Health Tech / IEDB endpoint reachability in `docs/environment_baseline.md`.
+  - Generated full NCBI BioSample and geographic metadata tables (`results/P1/supplementary/Supplementary_Table_S1_Unique_Genomes_1265.tsv`, `Supplementary_Table_S2_All_Retrieved_Assemblies_1923.tsv`, and `Supplementary_Table_S3_Geographic_Distribution.tsv`).
+  - Recorded formal Gate 1 sign-off in `docs/decisions.md` approving single-antigen SpaA–FliC progression to Phase 2.
