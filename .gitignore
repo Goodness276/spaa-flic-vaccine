@@ -7,3 +7,8 @@ data/raw/
 results/P1/blast_db/
 results/P1/refined/tmp_*/
 results/P1/genome_metadata_*.tsv
+results/P1/aln/
+results/P1/hits/
+results/P1/refined/*.faa
+results/P1/refined/*.fasta
+results/P1/refined/*_clu_*
