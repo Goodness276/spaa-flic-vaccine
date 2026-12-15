@@ -1,0 +1,8 @@
+Mask_Name	Start	End	Biological_Rationale	Length_aa
+AB_Latch_Loop	63	86	Snaps shut over K190-T494 crosslink (McConnell 2021)	24
+N_Alpha1_Interface	99	102	Packs against C-domain UV loop in shaft	4
+Signal_Groove_BetaF	168	179	Sorting-signal groove & FG loop	12
+Pilin_Motif_K190	180	192	W181xxxVxVYPK190 pilin motif; Lys190 crosslink	13
+C_PQ_Interface_Loop	372	376	Cationic PQ loop (R374) contacting FG loop	5
+C_UV_Interface_Loop	449	456	UV loop docking W181 and alpha1	8
+C_Tail_Junction	483	486	Pre-sorting-signal neck entering N-domain groove	4

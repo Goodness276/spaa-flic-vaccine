@@ -1,0 +1,8 @@
+Region_ID	Domain	Start	End	Length_aa	Mean_RSA	Mean_Cons_%	Sequence
+SpaA_Surf_01	N_Domain	117	125	9	0.431	82.32	YTNGHPTDK
+SpaA_Surf_02	N_Domain	127	133	7	0.42	92.35	TKVATKK
+SpaA_Surf_03	N_Domain	154	160	7	0.486	92.96	ELNGAEA
+SpaA_Surf_04	M_Domain	202	207	6	0.446	93.66	VDPDAT
+SpaA_Surf_05	M_Domain	296	301	6	0.378	88.73	QHKDQE
+SpaA_Surf_06	M_Domain	337	342	6	0.538	75.12	EESGDA
+SpaA_Surf_07	C_Domain	425	430	6	0.503	100.0	ESNVMK

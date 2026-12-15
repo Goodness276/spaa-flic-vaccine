@@ -1,0 +1,6 @@
+Region	Start	End	Status	Structural_Notes	Length_aa
+Signal_Peptide	1	52	Cleaved	Sec secretion signal peptide	52
+N_Domain	53	192	Mature_Shaft	CnaB fold; Lys190 pilin motif	140
+M_Domain	193	351	Mature_Shaft	CnaA fold; Ca2+ site + Lys199-Asn321 isopeptide	159
+C_Domain	352	486	Mature_Shaft	CnaB fold; Lys363-Asn482 isopeptide + Cys383-Cys443 disulfide	135
+Sortase_CWSS	487	527	Cleaved	LPLTG (491-495) cleaved at Thr494-Gly495	41
