@@ -24,6 +24,13 @@ Across **1,923 public NCBI *C. diphtheriae* assemblies** (1,918 QC-passed; **1,2
 * **Gate 1 Decision:** Advance **SpaA alone** (`93.98%` mature-region conservation across 71 lineages; `78.35%` prevalence in non-toxigenic `tox-` strains). Adding SpaD increases total strain coverage by only **+0.55%** (+7 genomes) and is excluded.
 * **Surveillance Boundary:** Public NCBI records contain **0 Nigerian isolates** and only **2 unique West African isolates** (Niger and Gambia), explicitly noted as a regional sampling gap.
 
+
+---
+
+## Key Phase 2 Findings (Surface & Pilus-Junction Map)
+- **Mature Shaft Monomer (`53–486`, 434 aa):** Trimmed cleaved Sec signal (`1–52`) and sortase `LPLTG` CWSS (`487–527`) from `UniProt Q6NF81`.
+- **Surface Accessibility (`3HR6` / `3HTL` / `7K7F`):** Masked **70 head-to-tail pilus-junction residues** (`AB` latch `63–86`, `Lys190` motif `180–192`, C-domain docking loops), isolating **184 unmasked surface-exposed residues (`42.4%`)** across **N-domain** (`36.4%` exposed, `93.67%` conserved), **M-domain** (`47.2%` exposed, `0` masked, `93.25%` conserved), and **C-domain** (`43.0%` exposed, `94.79%` conserved).
+
 ---
 
 ## Repository Structure

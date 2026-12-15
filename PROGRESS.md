@@ -45,3 +45,14 @@
   - Exported exact version-pinned Conda environment lockfile (`envs/spaa_pinned.yml`) and logged external DTU Health Tech / IEDB endpoint reachability in `docs/environment_baseline.md`.
   - Generated full NCBI BioSample and geographic metadata tables (`results/P1/supplementary/Supplementary_Table_S1_Unique_Genomes_1265.tsv`, `Supplementary_Table_S2_All_Retrieved_Assemblies_1923.tsv`, and `Supplementary_Table_S3_Geographic_Distribution.tsv`).
   - Recorded formal Gate 1 sign-off in `docs/decisions.md` approving single-antigen SpaA–FliC progression to Phase 2.
+
+### Phase 2: Protein Surface & Pilus-Junction Mapping — 2026-12-15
+- **Status:** Completed (`commit ff49f1c`)
+- **Completed:**
+  - Installed `freesasa 2.2.1` and `dssp 4.4.11` (`mkdssp`) into Conda environment `spaa` and refreshed `envs/spaa_pinned.yml`.
+  - Downloaded and archived reference sequence `UniProt Q6NF81` and experimental structures `PDB 3HR6` (1.6 Å native crystal), `PDB 3HTL` (1.8 Å SeMet crystal), and `PDB 7K7F` (NMR crosslinked $^{N}\text{SpaA}$–sorting-signal complex) in `data/refs/`.
+  - Executed `workflow/scripts/run_phase2.py`: trimmed Sec signal peptide (`1–52`) and C-terminal sortase CWSS (`487–527`) to retain mature shaft monomer (`53–486`, **434 aa**; `results/P2/mature_region.faa`).
+  - Masked **70 pilus-polymerization junction residues** (`AB` latch `63–86`, `Lys190` pilin motif `180–192`, sorting-signal groove `168–179`, C-domain docking loops `372–376`, `449–456`, `483–486`) and classified **184 unmasked surface-exposed residues** ($\text{RSA} \ge 0.20$; `42.4%` of mature SpaA) vs. **180 buried core residues** (`results/P2/spaa_residue_surface_map.tsv`).
+  - Domain exposure & 71-cluster conservation (`results/P2/domain_exposure_summary.tsv`): **N-domain** (`53–192`) `36.4%` exposed (`93.67%` conserved), **M-domain** (`193–351`) `47.2%` exposed / `0` masked (`93.25%` conserved), **C-domain** (`352–486`) `43.0%` exposed (`94.79%` conserved, including `100%`-invariant `SpaA_Surf_07` `ESNVMK` at `425–430`).
+- **Next Actions:**
+  - Run **Phase 3 (Epitope Prediction & Gate 2 Selection)** on `results/P2/mature_region.faa` (`53–486`) and `data/refs/3HR6.pdb`, applying the Phase 2 `Exposed_Candidate` and $\ge 90\%$ cluster-conservation filters.

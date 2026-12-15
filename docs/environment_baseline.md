@@ -17,3 +17,6 @@
 | IEDB Population Coverage | `http://tools.iedb.org/population/` | HTTP 200 (Reachable) |
 | IEDB MHC-I API | `http://tools-cluster-interface.iedb.org/tools_api/mhci/` | Unreachable (HTTPError) |
 | IEDB MHC-II API | `http://tools-cluster-interface.iedb.org/tools_api/mhcii/` | Unreachable (HTTPError) |
+
+## Phase 2 Tool Additions — 2026-12-15
+- Added `freesasa 2.2.1` (`freesasa-python`) and `dssp 4.4.11` (`mkdssp`) to `spaa` Conda environment; updated `envs/spaa_pinned.yml`.

@@ -18,3 +18,9 @@
 - **Documented Limitations & Scope Boundaries:**
   - Frame the construct specifically as a broad-spectrum anti-colonization subunit candidate targeting the dominant SpaA pilus lineage rather than a 100%-universal antigen (~36.8% of global isolates carry truncated/frameshifted `spaA` or alternative pilus clusters).
   - Public NCBI data contains only **2 unique West African isolates** and **0 Nigerian isolates** (`results/P1/supplementary/Supplementary_Table_S3_Geographic_Distribution.tsv`); regional West African clinical isolate sequencing is documented as an essential translational follow-up.
+
+## Phase 2 Structural & Surface Masking Lock — 2026-12-15
+- **Mature Monomer Boundaries:** `Q6NF81` residues `53–486` (`434` aa); `1–52` (Sec signal) and `487–527` (`LPLTG` sortase CWSS) excluded.
+- **Pilus-Junction Exclusion Mask (`70` aa):** `63–86` (`AB` latch), `99–102` (`N-alpha1`), `168–179` (sorting-signal groove), `180–192` (`W181xxxVxVYPK190` pilin motif), `372–376` (`C-PQ` loop), `449–456` (`C-UV` loop), and `483–486` (`C-tail`).
+- **Eligible Epitope Pool:** `184` unmasked `Exposed_Candidate` residues ($\text{RSA} \ge 0.20$) in `results/P2/spaa_residue_surface_map.tsv`.
+- **Arm C Whole-Domain Candidates:** **M-domain (`193–351`, 159 aa)** and **C-domain (`352–486`, 135 aa)** prioritized for intact-domain fusion due to internal Lys–Asn isopeptide stabilization (`Lys199–Asn321`, `Lys363–Asn482`) and absence of the reactive `Lys190` polymerization pocket.
