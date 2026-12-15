@@ -25,3 +25,11 @@
 - **Next Session (Tomorrow — Phase 2: Map the Protein):**
   - Confirm Gate 1 sign-off in `docs/decisions.md`.
   - Map SpaA mature boundaries (SignalP 6.0 / LPXTG anchor), internal isopeptide/disulfide/Ca2+ structural constraints (`3HR6`/`3HTL`), and K190 inter-subunit pilus junctions to isolate exposed B-cell/T-cell target regions.
+
+## Day 2 — 2026-12-15 (Phase 0 Closure & Gate 1 Decision Lock)
+- **Status:** Completed
+- **Completed:**
+  - Created `docs/decisions.md` recording Phase 0 methodology locks and the formal Gate 1 decision advancing **SpaA alone** (`93.98%` weighted conservation, `78.35%` prevalence in `tox-` isolates).
+  - Created `config/config.yaml` locking reference IDs (`Q6NF81`, `3HR6`, `3HTL`, `7K7F`, `3V47`) and Gate 1–4 thresholds.
+- **Next Actions:**
+  - Begin **Phase 2 (Map the Protein)**: fetch `3HR6`, `3HTL`, `7K7F`, and `3V47`, map mature boundaries (`53–486`) and `K190` inter-subunit junctions, and compute pilus surface exposure.

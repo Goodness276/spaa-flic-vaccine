@@ -1,0 +1,22 @@
+project:
+  name: spaa-flic-vaccine
+  target_uniprot: Q6NF81
+  target_locus: DIP2013
+  flic_reference_pdb: 3V47
+structures:
+  spaa_monomer_1: 3HR6
+  spaa_monomer_2: 3HTL
+  spaa_dimer_pilus: 7K7F
+thresholds:
+  gate1_presence_min: 90.0
+  gate1_identity_min: 90.0
+  gate2_min_epitopes_per_class: 2
+  gate2_human_identity_flag: 8
+  gate3_flic_plddt_min: 70.0
+  gate3_d1_rmsd_max: 2.0
+  gate4_clash_cutoff_angstrom: 2.5
+  gate4_dockq_min: 0.49
+regions:
+  - Global
+  - West_Africa
+  - Nigeria
