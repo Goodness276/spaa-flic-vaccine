@@ -1,4 +1,4 @@
 Domain	Residues	Total_aa	Exposed_aa	Exposed_%	Masked_aa	Buried_aa	Mean_Cons_%
-N_Domain	53-192	140	51	36.4	53	36	93.67
-M_Domain	193-351	159	75	47.2	0	84	93.25
-C_Domain	352-486	135	58	43.0	17	60	94.79
+N_Domain	53-192	140	39	27.9	55	46	93.67
+M_Domain	193-351	159	71	44.7	0	84	93.25
+C_Domain	352-486	135	48	35.6	24	61	94.79

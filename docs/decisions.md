@@ -21,6 +21,6 @@
 
 ## Phase 2 Structural & Surface Masking Lock — 2026-12-15
 - **Mature Monomer Boundaries:** `Q6NF81` residues `53–486` (`434` aa); `1–52` (Sec signal) and `487–527` (`LPLTG` sortase CWSS) excluded.
-- **Pilus-Junction Exclusion Mask (`70` aa):** `63–86` (`AB` latch), `99–102` (`N-alpha1`), `168–179` (sorting-signal groove), `180–192` (`W181xxxVxVYPK190` pilin motif), `372–376` (`C-PQ` loop), `449–456` (`C-UV` loop), and `483–486` (`C-tail`).
-- **Eligible Epitope Pool:** `184` unmasked `Exposed_Candidate` residues ($\text{RSA} \ge 0.20$) in `results/P2/spaa_residue_surface_map.tsv`.
+- **Pilus-Junction Exclusion Mask (`79` aa, literature + `3HR6` filament $\Delta\text{RSA} \ge 0.15$):** `63–86` (`AB` latch), `99–102` (`N-alpha1`), `168–179` (sorting-signal groove), `180–192` (`W181xxxVxVYPK190` pilin motif), `372–376` (`C-PQ` loop), `449–456` (`C-UV` loop), and `483–486` (`C-tail`).
+- **Eligible Epitope Pool:** `158` unmasked `Exposed_Candidate` residues ($\text{RSA} \ge 0.20$) in `results/P2/spaa_residue_surface_map.tsv`.
 - **Arm C Whole-Domain Candidates:** **M-domain (`193–351`, 159 aa)** and **C-domain (`352–486`, 135 aa)** prioritized for intact-domain fusion due to internal Lys–Asn isopeptide stabilization (`Lys199–Asn321`, `Lys363–Asn482`) and absence of the reactive `Lys190` polymerization pocket.

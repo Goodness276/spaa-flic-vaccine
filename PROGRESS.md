@@ -56,3 +56,11 @@
   - Domain exposure & 71-cluster conservation (`results/P2/domain_exposure_summary.tsv`): **N-domain** (`53–192`) `36.4%` exposed (`93.67%` conserved), **M-domain** (`193–351`) `47.2%` exposed / `0` masked (`93.25%` conserved), **C-domain** (`352–486`) `43.0%` exposed (`94.79%` conserved, including `100%`-invariant `SpaA_Surf_07` `ESNVMK` at `425–430`).
 - **Next Actions:**
   - Run **Phase 3 (Epitope Prediction & Gate 2 Selection)** on `results/P2/mature_region.faa` (`53–486`) and `data/refs/3HR6.pdb`, applying the Phase 2 `Exposed_Candidate` and $\ge 90\%$ cluster-conservation filters.
+
+### Phase 2 Final Refinement (`3HR6` Filament Delta-RSA, DSSP & `3V47` Reference) — 2026-12-15
+- **Completed:**
+  - Downloaded FliC adjuvant reference structure `PDB 3V47` into `data/refs/3V47.pdb`.
+  - Added crystallographic pilus-filament symmetry-mate $\Delta\text{RSA}$ calculation (`3HR6`) alongside NMR crosslinked joint burial (`7K7F`) and `DSSP` (`mkdssp`) secondary structure assignment (`results/P2/cleavage_verification.tsv`, `spaa_residue_surface_map.tsv`).
+  - Refined surface partition across mature SpaA (`53–486`, 434 aa): **79 masked pilus-junction residues** (`55` N-domain, `0` M-domain, `24` C-domain), **158 unmasked solvent-exposed residues** (`36.4%`; `39` N-domain, `71` M-domain, `48` C-domain), and **191 buried core residues**.
+- **Next Actions:**
+  - Install Phase 3 epitope predictors (`MHCflurry` + IEDB/DTU pipelines) and execute **Phase 3 (Epitope Prediction & Gate 2 Selection)**.

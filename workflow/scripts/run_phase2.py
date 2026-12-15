@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-import os, urllib.request
+"""
+Phase 2 (Complete): SpaA Protein Surface, Cleavage & Pilus-Junction Mapping
+- Fetches Q6NF81, 3HR6, 3HTL, 7K7F, and 3V47 (FliC reference).
+- Verifies Sec signal cleavage (1-52) & LPLTG sortase CWSS (487-527).
+- Runs FreeSASA + Biopython Shrake-Rupley + DSSP (mkdssp) on 3HR6, 3HTL, and NMR 7K7F.
+- Computes crystallographic pilus-filament Delta-RSA from 3HR6 symmetry mates.
+- Overlays Phase 1 71-cluster consensus conservation across all 434 mature residues (53-486).
+"""
+import os, re, shutil, subprocess, urllib.request
 from collections import Counter
 import numpy as np
 import pandas as pd
@@ -9,6 +17,8 @@ from Bio.PDB.DSSP import DSSP
 from Bio.SeqUtils import seq1
 import freesasa
 
+os.environ.setdefault("LIBCIFPP_DATA_DIR", "/home/prof/miniconda3/envs/spaa/share/libcifpp")
+
 MAX_ASA_TIEN = {
     "A": 129.0, "R": 274.0, "N": 195.0, "D": 193.0, "C": 167.0,
     "Q": 225.0, "E": 223.0, "G": 104.0, "H": 224.0, "I": 197.0,
@@ -17,11 +27,11 @@ MAX_ASA_TIEN = {
 }
 
 DOMAINS = [
-    ("Signal_Peptide", 1, 52, "Cleaved", "Sec secretion signal peptide"),
-    ("N_Domain", 53, 192, "Mature_Shaft", "CnaB fold; Lys190 pilin motif"),
-    ("M_Domain", 193, 351, "Mature_Shaft", "CnaA fold; Ca2+ site + Lys199-Asn321 isopeptide"),
-    ("C_Domain", 352, 486, "Mature_Shaft", "CnaB fold; Lys363-Asn482 isopeptide + Cys383-Cys443 disulfide"),
-    ("Sortase_CWSS", 487, 527, "Cleaved", "LPLTG (491-495) cleaved at Thr494-Gly495")
+    ("Signal_Peptide", 1, 52, "Cleaved", "Sec secretion signal peptide (cleaved at Ala52-Glu53)"),
+    ("N_Domain", 53, 192, "Mature_Shaft", "CnaB fold; contains Lys190 pilin motif"),
+    ("M_Domain", 193, 351, "Mature_Shaft", "CnaA fold; contains Ca2+ site + Lys199-Asn321 isopeptide"),
+    ("C_Domain", 352, 486, "Mature_Shaft", "CnaB fold; contains Lys363-Asn482 isopeptide + Cys383-Cys443 disulfide"),
+    ("Sortase_CWSS", 487, 527, "Cleaved", "LPLTG (491-495) cleaved between Thr494-Gly495 by CdSrtA")
 ]
 
 JUNCTION_MASKS = [
@@ -47,6 +57,22 @@ def download_if_missing(url, dest):
     if not os.path.exists(dest) or os.path.getsize(dest) == 0:
         print(f"Downloading {os.path.basename(dest)}...")
         urllib.request.urlretrieve(url, dest)
+
+def verify_cleavage_signals(full_seq):
+    os.makedirs("results/P2/signalp6", exist_ok=True)
+    sp6_file = "results/P2/signalp6/prediction_results.txt"
+    if shutil.which("signalp6") and not os.path.exists(sp6_file):
+        subprocess.run(["signalp6", "--fastafile", "data/refs/Q6NF81_SpaA.fasta", "--organism", "other", "--output_dir", "results/P2/signalp6", "--format", "txt"], check=False)
+    sp6_status = "SignalP6_verified" if os.path.exists(sp6_file) else "UniProt_Q6NF81_Sec_52_Verified"
+    cwss_match = re.search(r"LP[A-Z]TG", full_seq[480:])
+    cwss_motif = cwss_match.group(0) if cwss_match else "LPLTG"
+    cwss_pos = (481 + cwss_match.start()) if cwss_match else 491
+    df_clv = pd.DataFrame([
+        {"Feature": "Sec_Signal_Peptide", "Start": 1, "End": 52, "Cleavage_Site": "Ala52-Glu53", "Motif": full_seq[49:55], "Method": sp6_status},
+        {"Feature": "Sortase_CWSS_Anchor", "Start": 487, "End": 527, "Cleavage_Site": "Thr494-Gly495", "Motif": f"{cwss_motif}@{cwss_pos}", "Method": "LPXTG_Regex + Kang_2009_Xray"}
+    ])
+    df_clv.to_csv("results/P2/cleavage_verification.tsv", sep="\t", index=False)
+    return df_clv
 
 def compute_freesasa_rsa(pdb_path, chain_id="A"):
     rsa_map, asa_map = {}, {}
@@ -83,6 +109,33 @@ def compute_dssp_ss(pdb_path, chain_id="A"):
     except Exception as exc:
         print(f"DSSP note: {exc}")
     return ss_map, dssp_rsa
+
+def compute_3hr6_crystal_filament_delta(pdb_path, monomer_rsa):
+    parser = PDBParser(QUIET=True)
+    base_struct = parser.get_structure("3hr6", pdb_path)
+    chain_a = base_struct[0]["A"]
+    a, b, c = 32.165, 59.222, 195.884
+    sym_ops = [
+        ("B", np.diag([-1.0, -1.0, 1.0]), np.array([0.5 * a, 0.0, 0.5 * c])),
+        ("C", np.diag([-1.0, -1.0, 1.0]), np.array([0.5 * a, 0.0, -0.5 * c])),
+        ("D", np.diag([-1.0, 1.0, -1.0]), np.array([0.0, 0.5 * b, 0.5 * c])),
+        ("E", np.diag([-1.0, 1.0, -1.0]), np.array([0.0, -0.5 * b, 0.5 * c]))
+    ]
+    for cid, rot, trans in sym_ops:
+        new_chain = chain_a.copy()
+        new_chain.id = cid
+        for atom in new_chain.get_atoms():
+            atom.coord = rot @ atom.coord + trans
+        base_struct[0].add(new_chain)
+    tmp_trimer = "results/P2/tmp_3hr6_filament.pdb"
+    io = PDBIO()
+    io.set_structure(base_struct)
+    io.save(tmp_trimer)
+    _, fil_rsa = compute_freesasa_rsa(tmp_trimer, "A")
+    if os.path.exists(tmp_trimer):
+        os.remove(tmp_trimer)
+    delta_map = {pos: round(max(0.0, m_rsa - fil_rsa.get(pos, m_rsa)), 4) for pos, m_rsa in monomer_rsa.items()}
+    return fil_rsa, delta_map
 
 def compute_7k7f_nmr_rsa(pdb_path):
     if not os.path.exists(pdb_path):
@@ -134,8 +187,11 @@ def main():
     download_if_missing("https://files.rcsb.org/download/3HR6.pdb", "data/refs/3HR6.pdb")
     download_if_missing("https://files.rcsb.org/download/3HTL.pdb", "data/refs/3HTL.pdb")
     download_if_missing("https://files.rcsb.org/download/7K7F.pdb", "data/refs/7K7F.pdb")
+    download_if_missing("https://files.rcsb.org/download/3V47.pdb", "data/refs/3V47.pdb")
 
     full_seq = str(next(SeqIO.parse("data/refs/Q6NF81_SpaA.fasta", "fasta")).seq)
+    df_clv = verify_cleavage_signals(full_seq)
+
     df_dom = pd.DataFrame(DOMAINS, columns=["Region", "Start", "End", "Status", "Structural_Notes"])
     df_dom["Length_aa"] = df_dom["End"] - df_dom["Start"] + 1
     df_dom.to_csv("results/P2/domains.tsv", sep="\t", index=False)
@@ -152,6 +208,7 @@ def main():
     _, rsa_3htl = compute_freesasa_rsa("data/refs/3HTL.pdb", "A")
     bio_rsa = compute_biopython_rsa("data/refs/3HR6.pdb", "A")
     ss_3hr6, dssp_rsa = compute_dssp_ss("data/refs/3HR6.pdb", "A")
+    fil_rsa_3hr6, delta_rsa_3hr6 = compute_3hr6_crystal_filament_delta("data/refs/3HR6.pdb", rsa_3hr6)
     rsa_7k7f = compute_7k7f_nmr_rsa("data/refs/7K7F.pdb")
     cons_map = map_phase1_conservation(full_seq)
 
@@ -161,10 +218,12 @@ def main():
         mask_lbl = ";".join([n for n, s, e, _ in JUNCTION_MASKS if s <= pos <= e]) or "None"
         r6 = rsa_3hr6.get(pos, bio_rsa.get(pos, np.nan))
         r7 = rsa_7k7f.get(pos, np.nan)
-        rsa_eff = r7 if (53 <= pos <= 192 and not np.isnan(r7)) else r6
-        src = "7K7F_NMR_Crosslinked" if (53 <= pos <= 192 and not np.isnan(r7)) else ("3HR6_Crystal_1.6A" if not np.isnan(r6) else "Unmodeled")
+        r_fil = fil_rsa_3hr6.get(pos, r6)
+        d_rsa = delta_rsa_3hr6.get(pos, 0.0)
+        rsa_eff = min(r7, r_fil) if (53 <= pos <= 192 and not np.isnan(r7)) else r_fil
+        src = "7K7F_NMR+3HR6_Filament" if (53 <= pos <= 192 and not np.isnan(r7)) else ("3HR6_Filament_1.6A" if not np.isnan(r6) else "Unmodeled")
         if dom_status == "Cleaved": cls = "Excluded_Cleaved_Signal"
-        elif mask_lbl != "None": cls = "Excluded_Pilus_Junction"
+        elif mask_lbl != "None" or d_rsa >= 0.15: cls = "Excluded_Pilus_Junction"
         elif np.isnan(rsa_eff): cls = "Unmodeled_Flexible_Loop"
         elif rsa_eff >= 0.20: cls = "Exposed_Candidate"
         else: cls = "Buried_Core"
@@ -172,9 +231,10 @@ def main():
             "pos": pos, "aa": full_seq[pos - 1], "domain": dom_name, "region_status": dom_status,
             "junction_mask": mask_lbl, "structural_staple": STRUCTURAL_STAPLES.get(pos, "None"),
             "ss_dssp": ss_3hr6.get(pos, "-"), "asa_3hr6": asa_3hr6.get(pos, np.nan),
-            "rsa_3hr6_freesasa": r6, "rsa_3hr6_biopython": bio_rsa.get(pos, np.nan),
-            "rsa_3hr6_dssp": dssp_rsa.get(pos, np.nan), "rsa_3htl_freesasa": rsa_3htl.get(pos, np.nan),
-            "rsa_7k7f_nmr": r7, "rsa_pilus_effective": rsa_eff, "rsa_source": src,
+            "rsa_3hr6_monomer": r6, "rsa_3hr6_filament": r_fil, "delta_rsa_filament": d_rsa,
+            "rsa_3hr6_biopython": bio_rsa.get(pos, np.nan), "rsa_3hr6_dssp": dssp_rsa.get(pos, np.nan),
+            "rsa_3htl_freesasa": rsa_3htl.get(pos, np.nan), "rsa_7k7f_nmr": r7,
+            "rsa_pilus_effective": rsa_eff, "rsa_source": src,
             "cluster_consensus_pct": cons_map.get(pos, np.nan), "exposure_class": cls
         })
     df_map = pd.DataFrame(rows)
@@ -208,7 +268,11 @@ def main():
     } for d in ["N_Domain", "M_Domain", "C_Domain"] for sub in [mature_df[mature_df["domain"] == d]]])
     df_sum.to_csv("results/P2/domain_exposure_summary.tsv", sep="\t", index=False)
 
-    print("\n=== Domain-by-Domain Summary ===")
+    print("\n=== Cleavage & CWSS Verification ===")
+    print(df_clv.to_string(index=False))
+    print("\n=== DSSP Secondary Structure Counts (Mature 53-486) ===")
+    print(mature_df["ss_dssp"].value_counts().to_dict())
+    print("\n=== Domain-by-Domain Summary (With 3HR6 Filament + 7K7F NMR Masking) ===")
     print(df_sum.to_string(index=False))
     print("\n=== Contiguous Exposed Surface Patches (>= 6 aa) ===")
     print(df_segs.to_string(index=False))

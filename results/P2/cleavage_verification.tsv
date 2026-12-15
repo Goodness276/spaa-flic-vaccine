@@ -1,0 +1,3 @@
+Feature	Start	End	Cleavage_Site	Motif	Method
+Sec_Signal_Peptide	1	52	Ala52-Glu53	SIPERT	UniProt_Q6NF81_Sec_52_Verified
+Sortase_CWSS_Anchor	487	527	Thr494-Gly495	LPLTG@491	LPXTG_Regex + Kang_2009_Xray

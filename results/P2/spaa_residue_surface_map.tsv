@@ -1,526 +1,526 @@
-pos	aa	domain	region_status	junction_mask	structural_staple	ss_dssp	asa_3hr6	rsa_3hr6_freesasa	rsa_3hr6_biopython	rsa_3hr6_dssp	rsa_3htl_freesasa	rsa_7k7f_nmr	rsa_pilus_effective	rsa_source	cluster_consensus_pct	exposure_class
-1	M	Signal_Peptide	Cleaved	None	None	-								Unmodeled		Excluded_Cleaved_Signal
-2	T	Signal_Peptide	Cleaved	None	None	-								Unmodeled		Excluded_Cleaved_Signal
-3	A	Signal_Peptide	Cleaved	None	None	-								Unmodeled		Excluded_Cleaved_Signal
-4	R	Signal_Peptide	Cleaved	None	None	-								Unmodeled		Excluded_Cleaved_Signal
-5	G	Signal_Peptide	Cleaved	None	None	-								Unmodeled	76.81	Excluded_Cleaved_Signal
-6	C	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-7	R	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-8	L	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-9	A	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.57	Excluded_Cleaved_Signal
-10	T	Signal_Peptide	Cleaved	None	None	-								Unmodeled	97.14	Excluded_Cleaved_Signal
-11	L	Signal_Peptide	Cleaved	None	None	-								Unmodeled	97.14	Excluded_Cleaved_Signal
-12	A	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.57	Excluded_Cleaved_Signal
-13	T	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.57	Excluded_Cleaved_Signal
-14	T	Signal_Peptide	Cleaved	None	None	-								Unmodeled	95.71	Excluded_Cleaved_Signal
-15	L	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-16	T	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.57	Excluded_Cleaved_Signal
-17	F	Signal_Peptide	Cleaved	None	None	-								Unmodeled	87.14	Excluded_Cleaved_Signal
-18	F	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.57	Excluded_Cleaved_Signal
-19	V	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-20	S	Signal_Peptide	Cleaved	None	None	-								Unmodeled	95.71	Excluded_Cleaved_Signal
-21	N	Signal_Peptide	Cleaved	None	None	-								Unmodeled	90.0	Excluded_Cleaved_Signal
-22	V	Signal_Peptide	Cleaved	None	None	-								Unmodeled	84.29	Excluded_Cleaved_Signal
-23	T	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-24	L	Signal_Peptide	Cleaved	None	None	-								Unmodeled	88.57	Excluded_Cleaved_Signal
-25	A	Signal_Peptide	Cleaved	None	None	-								Unmodeled	70.0	Excluded_Cleaved_Signal
-26	S	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-27	V	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.59	Excluded_Cleaved_Signal
-28	F	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.59	Excluded_Cleaved_Signal
-29	A	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-30	E	Signal_Peptide	Cleaved	None	None	-								Unmodeled	94.37	Excluded_Cleaved_Signal
-31	E	Signal_Peptide	Cleaved	None	None	-								Unmodeled	94.37	Excluded_Cleaved_Signal
-32	S	Signal_Peptide	Cleaved	None	None	-								Unmodeled	80.28	Excluded_Cleaved_Signal
-33	Q	Signal_Peptide	Cleaved	None	None	-								Unmodeled	49.3	Excluded_Cleaved_Signal
-34	Y	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.59	Excluded_Cleaved_Signal
-35	H	Signal_Peptide	Cleaved	None	None	-								Unmodeled	97.18	Excluded_Cleaved_Signal
-36	A	Signal_Peptide	Cleaved	None	None	-								Unmodeled	95.77	Excluded_Cleaved_Signal
-37	V	Signal_Peptide	Cleaved	None	None	-								Unmodeled	61.97	Excluded_Cleaved_Signal
-38	Q	Signal_Peptide	Cleaved	None	None	-								Unmodeled	98.59	Excluded_Cleaved_Signal
-39	L	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-40	G	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-41	E	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-42	S	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-43	P	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-44	L	Signal_Peptide	Cleaved	None	None	-								Unmodeled	81.69	Excluded_Cleaved_Signal
-45	S	Signal_Peptide	Cleaved	None	None	-								Unmodeled	95.77	Excluded_Cleaved_Signal
-46	V	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-47	D	Signal_Peptide	Cleaved	None	None	-								Unmodeled	97.18	Excluded_Cleaved_Signal
-48	G	Signal_Peptide	Cleaved	None	None	-								Unmodeled	54.93	Excluded_Cleaved_Signal
-49	L	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-50	S	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-51	I	Signal_Peptide	Cleaved	None	None	-								Unmodeled	95.77	Excluded_Cleaved_Signal
-52	P	Signal_Peptide	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-53	E	N_Domain	Mature_Shaft	None	None	-						0.8804	0.8804	7K7F_NMR_Crosslinked	98.59	Exposed_Candidate
-54	R	N_Domain	Mature_Shaft	None	None	-	156.65	0.5717	0.5464			0.5099	0.5099	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-55	T	N_Domain	Mature_Shaft	None	None	-	1.61	0.0094	0.007			0.0473	0.0473	7K7F_NMR_Crosslinked	100.0	Buried_Core
-56	S	N_Domain	Mature_Shaft	None	None	-	0.46	0.003	0.0			0.0752	0.0752	7K7F_NMR_Crosslinked	100.0	Buried_Core
-57	I	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0			0.002	0.002	7K7F_NMR_Crosslinked	100.0	Buried_Core
-58	A	N_Domain	Mature_Shaft	None	None	-	3.09	0.024	0.0			0.0808	0.0808	7K7F_NMR_Crosslinked	90.14	Buried_Core
-59	V	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0			0.007	0.007	7K7F_NMR_Crosslinked	100.0	Buried_Core
-60	H	N_Domain	Mature_Shaft	None	None	-	11.97	0.0534	0.0054			0.124	0.124	7K7F_NMR_Crosslinked	97.18	Buried_Core
-61	A	N_Domain	Mature_Shaft	None	None	-	0.2	0.0016	0.0			0.0007	0.0007	7K7F_NMR_Crosslinked	100.0	Buried_Core
-62	L	N_Domain	Mature_Shaft	None	None	-	13.14	0.0654	0.0661			0.0038	0.0038	7K7F_NMR_Crosslinked	100.0	Buried_Core
-63	M	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	75.13	0.3354	0.2484			0.2529	0.2529	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-64	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	15.78	0.1518	0.0581			0.1912	0.1912	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-65	L	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	75.38	0.375	0.2145			0.5281	0.5281	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-66	P	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	52.4	0.3295	0.1687			0.3533	0.3533	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-67	T	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	141.23	0.8211	0.7932			0.6178	0.6178	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-68	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	110.81	1.0	1.0			0.8363	0.8363	7K7F_NMR_Crosslinked	83.1	Excluded_Pilus_Junction
-69	Q	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.3852	0.3852	7K7F_NMR_Crosslinked	95.77	Excluded_Pilus_Junction
-70	P	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.6338	0.6338	7K7F_NMR_Crosslinked	98.59	Excluded_Pilus_Junction
-71	A	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.5222	0.5222	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-72	N	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.2192	0.2192	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-73	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.4341	0.4341	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-74	T	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.4609	0.4609	7K7F_NMR_Crosslinked	81.69	Excluded_Pilus_Junction
-75	K	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.5531	0.5531	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-76	L	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.3138	0.3138	7K7F_NMR_Crosslinked	78.87	Excluded_Pilus_Junction
-77	D	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.6252	0.6252	7K7F_NMR_Crosslinked	97.18	Excluded_Pilus_Junction
-78	S	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.3996	0.3996	7K7F_NMR_Crosslinked	97.18	Excluded_Pilus_Junction
-79	I	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-						0.2971	0.2971	7K7F_NMR_Crosslinked	52.11	Excluded_Pilus_Junction
-80	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	130.05	1.0	1.0			0.5041	0.5041	7K7F_NMR_Crosslinked	49.3	Excluded_Pilus_Junction
-81	L	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	66.57	0.3312	0.307			0.3319	0.3319	7K7F_NMR_Crosslinked	50.7	Excluded_Pilus_Junction
-82	P	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	68.12	0.4285	0.4177			0.5627	0.5627	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-83	K	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	107.43	0.4552	0.3838			0.3589	0.3589	7K7F_NMR_Crosslinked	77.46	Excluded_Pilus_Junction
-84	V	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	19.79	0.1137	0.0208			0.1776	0.1776	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-85	D	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	66.39	0.344	0.1674			0.473	0.473	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-86	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	9.11	0.0876	0.0			0.4083	0.4083	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-87	M	N_Domain	Mature_Shaft	None	None	-	0.4	0.0018	0.0			0.0394	0.0394	7K7F_NMR_Crosslinked	77.46	Buried_Core
-88	S	N_Domain	Mature_Shaft	None	None	-	1.59	0.0103	0.0138			0.0646	0.0646	7K7F_NMR_Crosslinked	61.97	Buried_Core
-89	F	N_Domain	Mature_Shaft	None	None	-	0.13	0.0005	0.0			0.0141	0.0141	7K7F_NMR_Crosslinked	100.0	Buried_Core
-90	T	N_Domain	Mature_Shaft	None	None	-	3.26	0.019	0.0062			0.0307	0.0307	7K7F_NMR_Crosslinked	100.0	Buried_Core
-91	L	N_Domain	Mature_Shaft	None	None	-	0.01	0.0	0.006			0.004	0.004	7K7F_NMR_Crosslinked	100.0	Buried_Core
-92	Y	N_Domain	Mature_Shaft	None	None	-	16.61	0.0632	0.0204			0.1519	0.1519	7K7F_NMR_Crosslinked	100.0	Buried_Core
-93	R	N_Domain	Mature_Shaft	None	None	-	68.72	0.2508	0.2337			0.2738	0.2738	7K7F_NMR_Crosslinked	98.59	Exposed_Candidate
-94	V	N_Domain	Mature_Shaft	None	None	-	4.89	0.0281	0.02			0.0285	0.0285	7K7F_NMR_Crosslinked	98.59	Buried_Core
-95	N	N_Domain	Mature_Shaft	None	None	-	47.02	0.2411	0.1163			0.3157	0.3157	7K7F_NMR_Crosslinked	98.59	Exposed_Candidate
-96	E	N_Domain	Mature_Shaft	None	None	-	172.89	0.7753	0.6293			0.7055	0.7055	7K7F_NMR_Crosslinked	78.87	Exposed_Candidate
-97	I	N_Domain	Mature_Shaft	None	None	-	22.99	0.1167	0.1219			0.0613	0.0613	7K7F_NMR_Crosslinked	100.0	Buried_Core
-98	D	N_Domain	Mature_Shaft	None	None	-	73.75	0.3821	0.2833			0.4235	0.4235	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-99	L	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	37.06	0.1844	0.044			0.0777	0.0777	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-100	T	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	122.65	0.7131	0.6009			0.5645	0.5645	7K7F_NMR_Crosslinked	97.18	Excluded_Pilus_Junction
-101	T	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	57.55	0.3346	0.2855			0.4382	0.4382	7K7F_NMR_Crosslinked	80.28	Excluded_Pilus_Junction
-102	Q	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	128.03	0.569	0.5505			0.6204	0.6204	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-103	A	N_Domain	Mature_Shaft	None	None	-	85.65	0.664	0.5925			0.5267	0.5267	7K7F_NMR_Crosslinked	52.11	Exposed_Candidate
-104	G	N_Domain	Mature_Shaft	None	None	-	5.75	0.0553	0.0			0.0647	0.0647	7K7F_NMR_Crosslinked	100.0	Buried_Core
-105	W	N_Domain	Mature_Shaft	None	None	-	147.48	0.5175	0.4161			0.4258	0.4258	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-106	D	N_Domain	Mature_Shaft	None	None	-	69.2	0.3585	0.375			0.4486	0.4486	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-107	A	N_Domain	Mature_Shaft	None	None	-	40.24	0.312	0.2747			0.3882	0.3882	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-108	A	N_Domain	Mature_Shaft	None	None	-	21.35	0.1655	0.2026			0.0123	0.0123	7K7F_NMR_Crosslinked	98.59	Buried_Core
-109	S	N_Domain	Mature_Shaft	None	None	-	94.45	0.6094	0.6019			0.458	0.458	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-110	K	N_Domain	Mature_Shaft	None	None	-	173.35	0.7345	0.6964			0.5499	0.5499	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-111	I	N_Domain	Mature_Shaft	None	None	-	42.97	0.2181	0.2218			0.1822	0.1822	7K7F_NMR_Crosslinked	100.0	Buried_Core
-112	K	N_Domain	Mature_Shaft	None	None	-	125.46	0.5316	0.4958			0.3993	0.3993	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-113	L	N_Domain	Mature_Shaft	None	None	-	71.36	0.355	0.2061			0.3792	0.3792	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-114	E	N_Domain	Mature_Shaft	None	None	-	104.2	0.4673	0.4954			0.5577	0.5577	7K7F_NMR_Crosslinked	90.14	Exposed_Candidate
-115	E	N_Domain	Mature_Shaft	None	None	-	79.7	0.3574	0.3762			0.2628	0.2628	7K7F_NMR_Crosslinked	69.01	Exposed_Candidate
-116	L	N_Domain	Mature_Shaft	None	None	-	5.22	0.026	0.03			0.0047	0.0047	7K7F_NMR_Crosslinked	100.0	Buried_Core
-117	Y	N_Domain	Mature_Shaft	None	None	-	25.02	0.0951	0.0693			0.2026	0.2026	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-118	T	N_Domain	Mature_Shaft	None	None	-	61.27	0.3562	0.3421			0.4822	0.4822	7K7F_NMR_Crosslinked	60.56	Exposed_Candidate
-119	N	N_Domain	Mature_Shaft	None	None	-	140.98	0.723	0.6652			0.6756	0.6756	7K7F_NMR_Crosslinked	90.14	Exposed_Candidate
-120	G	N_Domain	Mature_Shaft	None	None	-	50.23	0.483	0.2169			0.3711	0.3711	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-121	H	N_Domain	Mature_Shaft	None	None	-	87.87	0.3923	0.399			0.5616	0.5616	7K7F_NMR_Crosslinked	43.66	Exposed_Candidate
-122	P	N_Domain	Mature_Shaft	None	None	-	48.29	0.3037	0.167			0.2988	0.2988	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-123	T	N_Domain	Mature_Shaft	None	None	-	32.62	0.1897	0.0702			0.2631	0.2631	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-124	D	N_Domain	Mature_Shaft	None	None	-	132.1	0.6844	0.5369			0.6829	0.6829	7K7F_NMR_Crosslinked	56.34	Exposed_Candidate
-125	K	N_Domain	Mature_Shaft	None	None	-	98.54	0.4176	0.3601			0.3416	0.3416	7K7F_NMR_Crosslinked	90.14	Exposed_Candidate
-126	V	N_Domain	Mature_Shaft	None	None	-	14.26	0.082	0.0308			0.0933	0.0933	7K7F_NMR_Crosslinked	100.0	Buried_Core
-127	T	N_Domain	Mature_Shaft	None	None	-	69.99	0.4069	0.2699			0.3949	0.3949	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-128	K	N_Domain	Mature_Shaft	None	None	-	116.75	0.4947	0.4208			0.55	0.55	7K7F_NMR_Crosslinked	98.59	Exposed_Candidate
-129	V	N_Domain	Mature_Shaft	None	None	-	54.64	0.314	0.3097			0.2837	0.2837	7K7F_NMR_Crosslinked	98.59	Exposed_Candidate
-130	A	N_Domain	Mature_Shaft	None	None	-	32.82	0.2544	0.1498			0.2491	0.2491	7K7F_NMR_Crosslinked	49.3	Exposed_Candidate
-131	T	N_Domain	Mature_Shaft	None	None	-	64.03	0.3722	0.3665			0.3979	0.3979	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-132	K	N_Domain	Mature_Shaft	None	None	-	81.41	0.345	0.1523			0.5103	0.5103	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-133	K	N_Domain	Mature_Shaft	None	None	-	81.55	0.3455	0.1552			0.5523	0.5523	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-134	T	N_Domain	Mature_Shaft	None	None	-	1.31	0.0076	0.0			0.0116	0.0116	7K7F_NMR_Crosslinked	100.0	Buried_Core
-135	E	N_Domain	Mature_Shaft	None	None	-	133.05	0.5966	0.4028			0.5652	0.5652	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-136	G	N_Domain	Mature_Shaft	None	None	-	68.54	0.659	0.5651			0.585	0.585	7K7F_NMR_Crosslinked	87.32	Exposed_Candidate
-137	G	N_Domain	Mature_Shaft	None	None	-	7.0	0.0673	0.0454			0.011	0.011	7K7F_NMR_Crosslinked	100.0	Buried_Core
-138	V	N_Domain	Mature_Shaft	None	None	-	42.49	0.2442	0.0763			0.4025	0.4025	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-139	A	N_Domain	Mature_Shaft	None	None	-	1.31	0.0101	0.0			0.0869	0.0869	7K7F_NMR_Crosslinked	100.0	Buried_Core
-140	K	N_Domain	Mature_Shaft	None	None	-	90.82	0.3848	0.1777			0.5932	0.5932	7K7F_NMR_Crosslinked	95.77	Exposed_Candidate
-141	F	N_Domain	Mature_Shaft	None	None	-	4.26	0.0177	0.005			0.0572	0.0572	7K7F_NMR_Crosslinked	100.0	Buried_Core
-142	D	N_Domain	Mature_Shaft	None	None	-	93.36	0.4837	0.3262			0.4794	0.4794	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-143	N	N_Domain	Mature_Shaft	None	None	-	101.55	0.5208	0.4997			0.5849	0.5849	7K7F_NMR_Crosslinked	81.69	Exposed_Candidate
-144	L	N_Domain	Mature_Shaft	None	None	-	7.77	0.0387	0.0421			0.0552	0.0552	7K7F_NMR_Crosslinked	100.0	Buried_Core
-145	T	N_Domain	Mature_Shaft	None	None	-	55.62	0.3234	0.3018			0.3709	0.3709	7K7F_NMR_Crosslinked	76.06	Exposed_Candidate
-146	P	N_Domain	Mature_Shaft	None	None	-	80.05	0.5034	0.3492			0.2975	0.2975	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-147	A	N_Domain	Mature_Shaft	None	None	-	11.05	0.0857	0.0187			0.0366	0.0366	7K7F_NMR_Crosslinked	100.0	Buried_Core
-148	L	N_Domain	Mature_Shaft	None	None	-	8.84	0.044	0.0481			0.0025	0.0025	7K7F_NMR_Crosslinked	100.0	Buried_Core
-149	Y	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0			0.0053	0.0053	7K7F_NMR_Crosslinked	100.0	Buried_Core
-150	L	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0			0.0101	0.0101	7K7F_NMR_Crosslinked	98.59	Buried_Core
-151	V	N_Domain	Mature_Shaft	None	None	-	0.04	0.0002	0.0069			0.0051	0.0051	7K7F_NMR_Crosslinked	100.0	Buried_Core
-152	V	N_Domain	Mature_Shaft	None	None	-	1.39	0.008	0.0			0.1213	0.1213	7K7F_NMR_Crosslinked	100.0	Buried_Core
-153	Q	N_Domain	Mature_Shaft	None	None	-	2.01	0.0089	0.0			0.0558	0.0558	7K7F_NMR_Crosslinked	98.59	Buried_Core
-154	E	N_Domain	Mature_Shaft	None	None	-	44.16	0.198	0.0			0.2437	0.2437	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-155	L	N_Domain	Mature_Shaft	None	None	-	25.83	0.1285	0.006			0.5861	0.5861	7K7F_NMR_Crosslinked	85.92	Exposed_Candidate
-156	N	N_Domain	Mature_Shaft	None	None	-	34.15	0.1751	0.0623			0.5381	0.5381	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-157	G	N_Domain	Mature_Shaft	None	None	-	6.73	0.0647	0.0			0.5149	0.5149	7K7F_NMR_Crosslinked	95.77	Exposed_Candidate
-158	A	N_Domain	Mature_Shaft	None	None	-	57.51	0.4458	0.2224			0.2385	0.2385	7K7F_NMR_Crosslinked	76.06	Exposed_Candidate
-159	E	N_Domain	Mature_Shaft	None	None	-	89.48	0.4013	0.1628			0.6893	0.6893	7K7F_NMR_Crosslinked	97.18	Exposed_Candidate
-160	A	N_Domain	Mature_Shaft	None	None	-	4.65	0.036	0.0			0.5923	0.5923	7K7F_NMR_Crosslinked	95.77	Exposed_Candidate
-161	V	N_Domain	Mature_Shaft	None	None	-	12.79	0.0735	0.0			0.0971	0.0971	7K7F_NMR_Crosslinked	100.0	Buried_Core
-162	V	N_Domain	Mature_Shaft	None	None	-	16.73	0.0962	0.0			0.3241	0.3241	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-163	R	N_Domain	Mature_Shaft	None	None	-	28.19	0.1029	0.008			0.4747	0.4747	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-164	S	N_Domain	Mature_Shaft	None	None	-	9.56	0.0617	0.0156			0.0598	0.0598	7K7F_NMR_Crosslinked	100.0	Buried_Core
-165	Q	N_Domain	Mature_Shaft	None	None	-	94.72	0.421	0.0381			0.5039	0.5039	7K7F_NMR_Crosslinked	100.0	Exposed_Candidate
-166	P	N_Domain	Mature_Shaft	None	None	-	21.03	0.1323	0.0456			0.2994	0.2994	7K7F_NMR_Crosslinked	98.59	Exposed_Candidate
-167	F	N_Domain	Mature_Shaft	None	None	-	46.13	0.1922	0.0855			0.0206	0.0206	7K7F_NMR_Crosslinked	100.0	Buried_Core
-168	L	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	59.55	0.2963	0.1195			0.0448	0.0448	7K7F_NMR_Crosslinked	95.77	Excluded_Pilus_Junction
-169	V	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	5.32	0.0306	0.0			0.0059	0.0059	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-170	A	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	23.96	0.1858	0.0094			0.0594	0.0594	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-171	A	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	2.54	0.0197	0.0			0.0017	0.0017	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-172	P	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	32.08	0.2017	0.0152			0.0999	0.0999	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-173	Q	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	60.68	0.2697	0.0952			0.1336	0.1336	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-174	T	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	80.49	0.468	0.2954			0.1866	0.1866	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-175	N	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	41.09	0.2107	0.2067			0.1439	0.1439	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-176	P	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	123.28	0.7754	0.4969			0.7185	0.7185	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-177	T	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	113.41	0.6594	0.6377			0.6502	0.6502	7K7F_NMR_Crosslinked	94.37	Excluded_Pilus_Junction
-178	G	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	52.92	0.5088	0.4833			0.4529	0.4529	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-179	D	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	124.94	0.6473	0.6775			0.564	0.564	7K7F_NMR_Crosslinked	52.11	Excluded_Pilus_Junction
-180	G	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	40.86	0.3929	0.1779			0.4127	0.4127	7K7F_NMR_Crosslinked	98.59	Excluded_Pilus_Junction
-181	W	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	172.26	0.6044	0.2251			0.3979	0.3979	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-182	L	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	51.91	0.2583	0.0961			0.3084	0.3084	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-183	Q	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	67.58	0.3003	0.1053			0.4431	0.4431	7K7F_NMR_Crosslinked	77.46	Excluded_Pilus_Junction
-184	D	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	67.42	0.3493	0.195			0.3187	0.3187	7K7F_NMR_Crosslinked	81.69	Excluded_Pilus_Junction
-185	V	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	3.13	0.018	0.0			0.0184	0.0184	7K7F_NMR_Crosslinked	98.59	Excluded_Pilus_Junction
-186	H	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	92.77	0.4142	0.0739			0.2445	0.2445	7K7F_NMR_Crosslinked	98.59	Excluded_Pilus_Junction
-187	V	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	19.93	0.1145	0.0278			0.0171	0.0171	7K7F_NMR_Crosslinked	98.59	Excluded_Pilus_Junction
-188	Y	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	95.91	0.3647	0.2371			0.0798	0.0798	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-189	P	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	12.92	0.0813	0.0828			0.0172	0.0172	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-190	K	N_Domain	Mature_Shaft	Pilin_Motif_K190	Interpilin_Isopeptide_Lys190	-	65.48	0.2775	0.2358			0.0367	0.0367	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-191	H	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	1.74	0.0078	0.0			0.0153	0.0153	7K7F_NMR_Crosslinked	94.37	Excluded_Pilus_Junction
-192	Q	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	13.27	0.059	0.0			0.2235	0.2235	7K7F_NMR_Crosslinked	100.0	Excluded_Pilus_Junction
-193	A	M_Domain	Mature_Shaft	None	None	-	48.13	0.3731	0.0655			0.3547	0.3731	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-194	L	M_Domain	Mature_Shaft	None	None	-	8.03	0.04	0.006			0.4829	0.04	3HR6_Crystal_1.6A	100.0	Buried_Core
-195	S	M_Domain	Mature_Shaft	None	None	-	57.31	0.3697	0.1046			0.9959	0.3697	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-196	E	M_Domain	Mature_Shaft	None	None	-	90.43	0.4055	0.0102				0.4055	3HR6_Crystal_1.6A	67.61	Exposed_Candidate
-197	P	M_Domain	Mature_Shaft	None	None	-	1.3	0.0082	0.0				0.0082	3HR6_Crystal_1.6A	98.59	Buried_Core
-198	V	M_Domain	Mature_Shaft	None	None	-	54.59	0.3137	0.0				0.3137	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-199	K	M_Domain	Mature_Shaft	None	Intradomain_Isopeptide_M_Lys199	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-200	T	M_Domain	Mature_Shaft	None	None	-	25.91	0.1506	0.007				0.1506	3HR6_Crystal_1.6A	100.0	Buried_Core
-201	A	M_Domain	Mature_Shaft	None	None	-	12.35	0.0958	0.0				0.0958	3HR6_Crystal_1.6A	100.0	Buried_Core
-202	V	M_Domain	Mature_Shaft	None	None	-	60.16	0.3457	0.0069				0.3457	3HR6_Crystal_1.6A	97.18	Exposed_Candidate
-203	D	M_Domain	Mature_Shaft	None	None	-	50.3	0.2606	0.0				0.2606	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-204	P	M_Domain	Mature_Shaft	None	Ca2+_Asp204	-	41.88	0.2634	0.0067				0.2634	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-205	D	M_Domain	Mature_Shaft	None	Ca2+_Asp205	-	74.19	0.3844	0.1728				0.3844	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-206	A	M_Domain	Mature_Shaft	None	None	-	96.31	0.7466	0.3514				0.7466	3HR6_Crystal_1.6A	69.01	Exposed_Candidate
-207	T	M_Domain	Mature_Shaft	None	None	-	116.55	0.6776	0.3148				0.6776	3HR6_Crystal_1.6A	95.77	Exposed_Candidate
-208	Q	M_Domain	Mature_Shaft	None	Ca2+_Gln208	-	15.34	0.0682	0.0				0.0682	3HR6_Crystal_1.6A	100.0	Buried_Core
-209	P	M_Domain	Mature_Shaft	None	None	-	25.67	0.1614	0.0				0.1614	3HR6_Crystal_1.6A	100.0	Buried_Core
-210	G	M_Domain	Mature_Shaft	None	Ca2+_Gly210	-	4.09	0.0393	0.0				0.0393	3HR6_Crystal_1.6A	100.0	Buried_Core
-211	F	M_Domain	Mature_Shaft	None	None	-	5.4	0.0225	0.0				0.0225	3HR6_Crystal_1.6A	100.0	Buried_Core
-212	S	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-213	V	M_Domain	Mature_Shaft	None	None	-	7.19	0.0413	0.0				0.0413	3HR6_Crystal_1.6A	100.0	Buried_Core
-214	G	M_Domain	Mature_Shaft	None	None	-	51.47	0.4949	0.0				0.4949	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-215	E	M_Domain	Mature_Shaft	None	Ca2+_Glu215	-	41.39	0.1856	0.0				0.1856	3HR6_Crystal_1.6A	100.0	Buried_Core
-216	N	M_Domain	Mature_Shaft	None	None	-	65.5	0.3359	0.0				0.3359	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-217	V	M_Domain	Mature_Shaft	None	None	-	0.04	0.0002	0.0				0.0002	3HR6_Crystal_1.6A	100.0	Buried_Core
-218	K	M_Domain	Mature_Shaft	None	None	-	51.39	0.2177	0.0139				0.2177	3HR6_Crystal_1.6A	49.3	Exposed_Candidate
-219	Y	M_Domain	Mature_Shaft	None	None	-	0.31	0.0012	0.0046				0.0012	3HR6_Crystal_1.6A	100.0	Buried_Core
-220	R	M_Domain	Mature_Shaft	None	None	-	80.18	0.2926	0.0044				0.2926	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-221	V	M_Domain	Mature_Shaft	None	None	-	1.17	0.0067	0.0139				0.0067	3HR6_Crystal_1.6A	100.0	Buried_Core
-222	A	M_Domain	Mature_Shaft	None	None	-	6.35	0.0492	0.0				0.0492	3HR6_Crystal_1.6A	97.18	Buried_Core
-223	T	M_Domain	Mature_Shaft	None	None	-	0.41	0.0024	0.0				0.0024	3HR6_Crystal_1.6A	100.0	Buried_Core
-224	K	M_Domain	Mature_Shaft	None	None	-	94.31	0.3996	0.0529				0.3996	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-225	I	M_Domain	Mature_Shaft	None	None	-	0.3	0.0015	0.0				0.0015	3HR6_Crystal_1.6A	100.0	Buried_Core
-226	P	M_Domain	Mature_Shaft	None	None	-	15.24	0.0959	0.0				0.0959	3HR6_Crystal_1.6A	100.0	Buried_Core
-227	E	M_Domain	Mature_Shaft	None	None	-	77.11	0.3458	0.0673				0.3458	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-228	I	M_Domain	Mature_Shaft	None	None	-	11.41	0.0579	0.0				0.0579	3HR6_Crystal_1.6A	100.0	Buried_Core
-229	A	M_Domain	Mature_Shaft	None	None	-	14.24	0.1104	0.0				0.1104	3HR6_Crystal_1.6A	94.37	Buried_Core
-230	S	M_Domain	Mature_Shaft	None	None	-	83.13	0.5363	0.2725				0.5363	3HR6_Crystal_1.6A	57.75	Exposed_Candidate
-231	N	M_Domain	Mature_Shaft	None	None	-	149.21	0.7652	0.7382				0.7652	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-232	T	M_Domain	Mature_Shaft	None	None	-	35.8	0.2081	0.0				0.2081	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-233	K	M_Domain	Mature_Shaft	None	None	-	83.49	0.3538	0.2165				0.3538	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-234	F	M_Domain	Mature_Shaft	None	None	-	8.27	0.0344	0.0				0.0344	3HR6_Crystal_1.6A	100.0	Buried_Core
-235	E	M_Domain	Mature_Shaft	None	None	-	76.19	0.3416	0.0415				0.3416	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-236	G	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	97.18	Buried_Core
-237	F	M_Domain	Mature_Shaft	None	None	-	0.16	0.0007	0.0				0.0007	3HR6_Crystal_1.6A	100.0	Buried_Core
-238	T	M_Domain	Mature_Shaft	None	None	-	1.94	0.0113	0.0				0.0113	3HR6_Crystal_1.6A	100.0	Buried_Core
-239	V	M_Domain	Mature_Shaft	None	None	-	4.64	0.0267	0.0331				0.0267	3HR6_Crystal_1.6A	100.0	Buried_Core
-240	A	M_Domain	Mature_Shaft	None	None	-	0.09	0.0007	0.0				0.0007	3HR6_Crystal_1.6A	98.59	Buried_Core
-241	D	M_Domain	Mature_Shaft	None	Catalytic_Asp241	-	3.6	0.0187	0.0313				0.0187	3HR6_Crystal_1.6A	100.0	Buried_Core
-242	K	M_Domain	Mature_Shaft	None	None	-	22.47	0.0952	0.0093				0.0952	3HR6_Crystal_1.6A	100.0	Buried_Core
-243	L	M_Domain	Mature_Shaft	None	None	-	0.14	0.0007	0.0				0.0007	3HR6_Crystal_1.6A	100.0	Buried_Core
-244	P	M_Domain	Mature_Shaft	None	None	-	9.8	0.0616	0.0				0.0616	3HR6_Crystal_1.6A	100.0	Buried_Core
-245	A	M_Domain	Mature_Shaft	None	None	-	29.74	0.2305	0.0				0.2305	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-246	E	M_Domain	Mature_Shaft	None	None	-	29.42	0.1319	0.0				0.1319	3HR6_Crystal_1.6A	100.0	Buried_Core
-247	L	M_Domain	Mature_Shaft	None	None	-	10.8	0.0537	0.0				0.0537	3HR6_Crystal_1.6A	100.0	Buried_Core
-248	G	M_Domain	Mature_Shaft	None	None	-	18.79	0.1807	0.0				0.1807	3HR6_Crystal_1.6A	97.18	Buried_Core
-249	K	M_Domain	Mature_Shaft	None	None	-	123.75	0.5244	0.2952				0.5244	3HR6_Crystal_1.6A	78.87	Exposed_Candidate
-250	P	M_Domain	Mature_Shaft	None	None	-	7.84	0.0493	0.0278				0.0493	3HR6_Crystal_1.6A	98.59	Buried_Core
-251	D	M_Domain	Mature_Shaft	None	None	-	55.07	0.2853	0.152				0.2853	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-252	T	M_Domain	Mature_Shaft	None	None	-	101.96	0.5928	0.1723				0.5928	3HR6_Crystal_1.6A	87.32	Exposed_Candidate
-253	N	M_Domain	Mature_Shaft	None	None	-	136.42	0.6996	0.5077				0.6996	3HR6_Crystal_1.6A	77.46	Exposed_Candidate
-254	K	M_Domain	Mature_Shaft	None	None	-	97.74	0.4141	0.2501				0.4141	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-255	I	M_Domain	Mature_Shaft	None	None	-	22.35	0.1135	0.0				0.1135	3HR6_Crystal_1.6A	100.0	Buried_Core
-256	T	M_Domain	Mature_Shaft	None	None	-	65.36	0.38	0.1123				0.38	3HR6_Crystal_1.6A	66.2	Exposed_Candidate
-257	V	M_Domain	Mature_Shaft	None	None	-	20.5	0.1178	0.0				0.1178	3HR6_Crystal_1.6A	94.37	Buried_Core
-258	T	M_Domain	Mature_Shaft	None	None	-	39.09	0.2273	0.0491				0.2273	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-259	L	M_Domain	Mature_Shaft	None	None	-	10.59	0.0527	0.0				0.0527	3HR6_Crystal_1.6A	100.0	Buried_Core
-260	G	M_Domain	Mature_Shaft	None	None	-	39.85	0.3831	0.1765				0.3831	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-261	G	M_Domain	Mature_Shaft	None	None	-	67.56	0.6496	0.3351				0.6496	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-262	K	M_Domain	Mature_Shaft	None	None	-	142.54	0.604	0.3739				0.604	3HR6_Crystal_1.6A	52.11	Exposed_Candidate
-263	P	M_Domain	Mature_Shaft	None	None	-	116.81	0.7346	0.6429				0.7346	3HR6_Crystal_1.6A	84.51	Exposed_Candidate
-264	I	M_Domain	Mature_Shaft	None	None	-	25.49	0.1294	0.0605				0.1294	3HR6_Crystal_1.6A	90.14	Buried_Core
-265	N	M_Domain	Mature_Shaft	None	None	-	97.12	0.498	0.2902				0.498	3HR6_Crystal_1.6A	87.32	Exposed_Candidate
-266	S	M_Domain	Mature_Shaft	None	None	-	92.37	0.5959	0.4551				0.5959	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-267	T	M_Domain	Mature_Shaft	None	None	-	134.1	0.7797	0.4468				0.7797	3HR6_Crystal_1.6A	87.32	Exposed_Candidate
-268	D	M_Domain	Mature_Shaft	None	None	-	14.25	0.0738	0.0278				0.0738	3HR6_Crystal_1.6A	100.0	Buried_Core
-269	V	M_Domain	Mature_Shaft	None	None	-	20.2	0.1161	0.0062				0.1161	3HR6_Crystal_1.6A	74.65	Buried_Core
-270	S	M_Domain	Mature_Shaft	None	None	-	46.22	0.2982	0.0847				0.2982	3HR6_Crystal_1.6A	60.56	Exposed_Candidate
-271	V	M_Domain	Mature_Shaft	None	None	-	65.97	0.3792	0.1455				0.3792	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-272	Q	M_Domain	Mature_Shaft	None	None	-	78.21	0.3476	0.2558				0.3476	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-273	T	M_Domain	Mature_Shaft	None	None	-	51.04	0.2967	0.0319				0.2967	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-274	Y	M_Domain	Mature_Shaft	None	None	-	20.97	0.0797	0.0046				0.0797	3HR6_Crystal_1.6A	100.0	Buried_Core
-275	Q	M_Domain	Mature_Shaft	None	None	-	88.32	0.3926	0.0869				0.3926	3HR6_Crystal_1.6A	81.69	Exposed_Candidate
-276	V	M_Domain	Mature_Shaft	None	None	-	49.86	0.2866	0.0208				0.2866	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-277	G	M_Domain	Mature_Shaft	None	None	-	71.46	0.6871	0.2748				0.6871	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-278	D	M_Domain	Mature_Shaft	None	None	-	111.83	0.5794	0.2448				0.5794	3HR6_Crystal_1.6A	85.92	Exposed_Candidate
-279	R	M_Domain	Mature_Shaft	None	None	-	59.5	0.2171	0.008				0.2171	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-280	T	M_Domain	Mature_Shaft	None	None	-	6.28	0.0365	0.0				0.0365	3HR6_Crystal_1.6A	100.0	Buried_Core
-281	V	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-282	L	M_Domain	Mature_Shaft	None	None	-	2.57	0.0128	0.012				0.0128	3HR6_Crystal_1.6A	100.0	Buried_Core
-283	S	M_Domain	Mature_Shaft	None	None	-	3.64	0.0235	0.0				0.0235	3HR6_Crystal_1.6A	100.0	Buried_Core
-284	V	M_Domain	Mature_Shaft	None	None	-	1.04	0.006	0.0131				0.006	3HR6_Crystal_1.6A	100.0	Buried_Core
-285	Q	M_Domain	Mature_Shaft	None	None	-	32.94	0.1464	0.0389				0.1464	3HR6_Crystal_1.6A	100.0	Buried_Core
-286	L	M_Domain	Mature_Shaft	None	None	-	0.22	0.0011	0.006				0.0011	3HR6_Crystal_1.6A	100.0	Buried_Core
-287	A	M_Domain	Mature_Shaft	None	None	-	40.62	0.3149	0.0655				0.3149	3HR6_Crystal_1.6A	59.15	Exposed_Candidate
-288	G	M_Domain	Mature_Shaft	None	None	-	43.81	0.4213	0.1499				0.4213	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-289	A	M_Domain	Mature_Shaft	None	None	-	66.33	0.5142	0.0638				0.5142	3HR6_Crystal_1.6A	94.37	Exposed_Candidate
-290	T	M_Domain	Mature_Shaft	None	None	-	14.33	0.0833	0.0195				0.0833	3HR6_Crystal_1.6A	60.56	Buried_Core
-291	L	M_Domain	Mature_Shaft	None	None	-	22.1	0.11	0.012				0.11	3HR6_Crystal_1.6A	100.0	Buried_Core
-292	Q	M_Domain	Mature_Shaft	None	None	-	102.22	0.4543	0.2141				0.4543	3HR6_Crystal_1.6A	60.56	Exposed_Candidate
-293	S	M_Domain	Mature_Shaft	None	None	-	36.87	0.2379	0.064				0.2379	3HR6_Crystal_1.6A	60.56	Exposed_Candidate
-294	L	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-295	D	M_Domain	Mature_Shaft	None	None	-	37.61	0.1949	0.0944				0.1949	3HR6_Crystal_1.6A	92.96	Buried_Core
-296	Q	M_Domain	Mature_Shaft	None	None	-	134.27	0.5968	0.4452				0.5968	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-297	H	M_Domain	Mature_Shaft	None	None	-	45.55	0.2033	0.0244				0.2033	3HR6_Crystal_1.6A	95.77	Exposed_Candidate
-298	K	M_Domain	Mature_Shaft	None	None	-	102.51	0.4344	0.1985				0.4344	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-299	D	M_Domain	Mature_Shaft	None	None	-	98.46	0.5101	0.166				0.5101	3HR6_Crystal_1.6A	69.01	Exposed_Candidate
-300	Q	M_Domain	Mature_Shaft	None	None	-	63.47	0.2821	0.0877				0.2821	3HR6_Crystal_1.6A	69.01	Exposed_Candidate
-301	E	M_Domain	Mature_Shaft	None	None	-	53.74	0.241	0.0				0.241	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-302	L	M_Domain	Mature_Shaft	None	None	-	0.58	0.0029	0.006				0.0029	3HR6_Crystal_1.6A	98.59	Buried_Core
-303	V	M_Domain	Mature_Shaft	None	None	-	18.35	0.1055	0.0				0.1055	3HR6_Crystal_1.6A	100.0	Buried_Core
-304	V	M_Domain	Mature_Shaft	None	None	-	3.77	0.0217	0.0347				0.0217	3HR6_Crystal_1.6A	100.0	Buried_Core
-305	E	M_Domain	Mature_Shaft	None	None	-	39.46	0.177	0.0192				0.177	3HR6_Crystal_1.6A	98.59	Buried_Core
-306	F	M_Domain	Mature_Shaft	None	None	-	0.82	0.0034	0.0145				0.0034	3HR6_Crystal_1.6A	100.0	Buried_Core
-307	E	M_Domain	Mature_Shaft	None	None	-	22.58	0.1012	0.0				0.1012	3HR6_Crystal_1.6A	100.0	Buried_Core
-308	A	M_Domain	Mature_Shaft	None	None	-	1.04	0.008	0.0				0.008	3HR6_Crystal_1.6A	100.0	Buried_Core
-309	P	M_Domain	Mature_Shaft	None	None	-	49.66	0.3123	0.0076				0.3123	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-310	V	M_Domain	Mature_Shaft	None	None	-	1.42	0.0082	0.0				0.0082	3HR6_Crystal_1.6A	100.0	Buried_Core
-311	T	M_Domain	Mature_Shaft	None	None	-	66.71	0.3878	0.0				0.3878	3HR6_Crystal_1.6A	84.51	Exposed_Candidate
-312	K	M_Domain	Mature_Shaft	None	None	-	110.47	0.4681	0.0241				0.4681	3HR6_Crystal_1.6A	92.96	Exposed_Candidate
-313	Q	M_Domain	Mature_Shaft	None	None	-	36.11	0.1605	0.0048				0.1605	3HR6_Crystal_1.6A	100.0	Buried_Core
-314	P	M_Domain	Mature_Shaft	None	None	-	0.19	0.0012	0.0				0.0012	3HR6_Crystal_1.6A	100.0	Buried_Core
-315	E	M_Domain	Mature_Shaft	None	None	-	167.55	0.7513	0.4836				0.7513	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-316	N	M_Domain	Mature_Shaft	None	None	-	81.62	0.4186	0.0876				0.4186	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-317	G	M_Domain	Mature_Shaft	None	None	-	0.06	0.0005	0.0				0.0005	3HR6_Crystal_1.6A	98.59	Buried_Core
-318	Q	M_Domain	Mature_Shaft	None	None	-	19.3	0.0858	0.0				0.0858	3HR6_Crystal_1.6A	100.0	Buried_Core
-319	L	M_Domain	Mature_Shaft	None	None	-	0.04	0.0002	0.0				0.0002	3HR6_Crystal_1.6A	100.0	Buried_Core
-320	D	M_Domain	Mature_Shaft	None	None	-	58.94	0.3054	0.0				0.3054	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-321	N	M_Domain	Mature_Shaft	None	Intradomain_Isopeptide_M_Asn321	-	4.1	0.021	0.0				0.021	3HR6_Crystal_1.6A	100.0	Buried_Core
-322	Q	M_Domain	Mature_Shaft	None	None	-	30.9	0.1373	0.0333				0.1373	3HR6_Crystal_1.6A	100.0	Buried_Core
-323	A	M_Domain	Mature_Shaft	None	None	-	0.02	0.0001	0.0				0.0001	3HR6_Crystal_1.6A	100.0	Buried_Core
-324	W	M_Domain	Mature_Shaft	None	None	-	21.55	0.0756	0.0339				0.0756	3HR6_Crystal_1.6A	94.37	Buried_Core
-325	V	M_Domain	Mature_Shaft	None	None	-	0.03	0.0002	0.0				0.0002	3HR6_Crystal_1.6A	98.59	Buried_Core
-326	L	M_Domain	Mature_Shaft	None	None	-	0.37	0.0019	0.0				0.0019	3HR6_Crystal_1.6A	100.0	Buried_Core
-327	P	M_Domain	Mature_Shaft	None	None	-	3.97	0.025	0.0				0.025	3HR6_Crystal_1.6A	100.0	Buried_Core
-328	S	M_Domain	Mature_Shaft	None	None	-	14.09	0.0909	0.0				0.0909	3HR6_Crystal_1.6A	97.18	Buried_Core
-329	N	M_Domain	Mature_Shaft	None	None	-	39.46	0.2024	0.0055				0.2024	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-330	P	M_Domain	Mature_Shaft	None	None	-	26.78	0.1684	0.027				0.1684	3HR6_Crystal_1.6A	95.77	Buried_Core
-331	T	M_Domain	Mature_Shaft	None	None	-	153.0	0.8895	0.6881				0.8895	3HR6_Crystal_1.6A	85.92	Exposed_Candidate
-332	A	M_Domain	Mature_Shaft	None	None	-	74.92	0.5808	0.2517				0.5808	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-333	Q	M_Domain	Mature_Shaft	None	None	-	116.39	0.5173	0.1671				0.5173	3HR6_Crystal_1.6A	69.01	Exposed_Candidate
-334	W	M_Domain	Mature_Shaft	None	None	-	14.87	0.0522	0.0				0.0522	3HR6_Crystal_1.6A	100.0	Buried_Core
-335	D	M_Domain	Mature_Shaft	None	None	-	21.85	0.1132	0.0167				0.1132	3HR6_Crystal_1.6A	100.0	Buried_Core
-336	P	M_Domain	Mature_Shaft	None	None	-	5.81	0.0365	0.0				0.0365	3HR6_Crystal_1.6A	100.0	Buried_Core
-337	E	M_Domain	Mature_Shaft	None	None	-	63.41	0.2843	0.1779				0.2843	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-338	E	M_Domain	Mature_Shaft	None	None	-	96.63	0.4333	0.1586				0.4333	3HR6_Crystal_1.6A	29.58	Exposed_Candidate
-339	S	M_Domain	Mature_Shaft	None	None	-	105.47	0.6805	0.6408				0.6805	3HR6_Crystal_1.6A	47.89	Exposed_Candidate
-340	G	M_Domain	Mature_Shaft	None	None	-	47.57	0.4574	0.411				0.4574	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-341	D	M_Domain	Mature_Shaft	None	None	-	126.54	0.6556	0.6558				0.6556	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-342	A	M_Domain	Mature_Shaft	None	None	-	92.16	0.7144	0.5985				0.7144	3HR6_Crystal_1.6A	73.24	Exposed_Candidate
-343	A	M_Domain	Mature_Shaft	None	None	-	15.35	0.119	0.0				0.119	3HR6_Crystal_1.6A	97.18	Buried_Core
-344	L	M_Domain	Mature_Shaft	None	None	-	55.88	0.278	0.0661				0.278	3HR6_Crystal_1.6A	90.14	Exposed_Candidate
-345	R	M_Domain	Mature_Shaft	None	None	-	88.56	0.3232	0.1006				0.3232	3HR6_Crystal_1.6A	73.24	Exposed_Candidate
-346	G	M_Domain	Mature_Shaft	None	None	-	1.14	0.011	0.0				0.011	3HR6_Crystal_1.6A	98.59	Buried_Core
-347	M	M_Domain	Mature_Shaft	None	None	-	24.12	0.1077	0.0115				0.1077	3HR6_Crystal_1.6A	61.97	Buried_Core
-348	P	M_Domain	Mature_Shaft	None	None	-	28.62	0.18	0.0				0.18	3HR6_Crystal_1.6A	63.38	Buried_Core
-349	S	M_Domain	Mature_Shaft	None	None	-	1.86	0.012	0.0				0.012	3HR6_Crystal_1.6A	100.0	Buried_Core
-350	S	M_Domain	Mature_Shaft	None	None	-	4.41	0.0285	0.0				0.0285	3HR6_Crystal_1.6A	100.0	Buried_Core
-351	R	M_Domain	Mature_Shaft	None	None	-	147.11	0.5369	0.2056				0.5369	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-352	V	C_Domain	Mature_Shaft	None	None	-	0.48	0.0028	0.0				0.0028	3HR6_Crystal_1.6A	100.0	Buried_Core
-353	S	C_Domain	Mature_Shaft	None	None	-	13.15	0.0849	0.0				0.0849	3HR6_Crystal_1.6A	100.0	Buried_Core
-354	S	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-355	K	C_Domain	Mature_Shaft	None	None	-	7.65	0.0324	0.0				0.0324	3HR6_Crystal_1.6A	100.0	Buried_Core
-356	F	C_Domain	Mature_Shaft	None	None	-	0.2	0.0008	0.0				0.0008	3HR6_Crystal_1.6A	59.15	Buried_Core
-357	G	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-358	Q	C_Domain	Mature_Shaft	None	None	-	28.35	0.126	0.0243				0.126	3HR6_Crystal_1.6A	100.0	Buried_Core
-359	I	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-360	T	C_Domain	Mature_Shaft	None	None	-	23.91	0.139	0.014				0.139	3HR6_Crystal_1.6A	100.0	Buried_Core
-361	I	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-362	E	C_Domain	Mature_Shaft	None	None	-	35.96	0.1612	0.0913				0.1612	3HR6_Crystal_1.6A	59.15	Buried_Core
-363	K	C_Domain	Mature_Shaft	None	Intradomain_Isopeptide_C_Lys363	-	6.72	0.0285	0.0				0.0285	3HR6_Crystal_1.6A	100.0	Buried_Core
-364	S	C_Domain	Mature_Shaft	None	None	-	26.28	0.1696	0.0441				0.1696	3HR6_Crystal_1.6A	59.15	Buried_Core
-365	F	C_Domain	Mature_Shaft	None	None	-	0.38	0.0016	0.0				0.0016	3HR6_Crystal_1.6A	100.0	Buried_Core
-366	D	C_Domain	Mature_Shaft	None	None	-	62.26	0.3226	0.259				0.3226	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-367	G	C_Domain	Mature_Shaft	None	None	-	60.6	0.5827	0.5722				0.5827	3HR6_Crystal_1.6A	94.37	Exposed_Candidate
-368	N	C_Domain	Mature_Shaft	None	None	-	89.87	0.4609	0.1739				0.4609	3HR6_Crystal_1.6A	77.46	Exposed_Candidate
-369	T	C_Domain	Mature_Shaft	None	None	-	91.76	0.5335	0.113				0.5335	3HR6_Crystal_1.6A	97.18	Exposed_Candidate
-370	P	C_Domain	Mature_Shaft	None	None	-	2.47	0.0155	0.0				0.0155	3HR6_Crystal_1.6A	100.0	Buried_Core
-371	G	C_Domain	Mature_Shaft	None	None	-	25.82	0.2483	0.0697				0.2483	3HR6_Crystal_1.6A	61.97	Exposed_Candidate
-372	A	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	89.72	0.6955	0.5814				0.6955	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-373	D	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	127.09	0.6585	0.4035				0.6585	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-374	R	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	60.42	0.2205	0.093				0.2205	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-375	T	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	61.31	0.3565	0.1326				0.3565	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-376	A	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	0.31	0.0024	0.0				0.0024	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-377	T	C_Domain	Mature_Shaft	None	None	-	15.21	0.0884	0.0				0.0884	3HR6_Crystal_1.6A	100.0	Buried_Core
-378	F	C_Domain	Mature_Shaft	None	None	-	0.13	0.0006	0.0				0.0006	3HR6_Crystal_1.6A	100.0	Buried_Core
-379	Q	C_Domain	Mature_Shaft	None	None	-	36.47	0.1621	0.0583				0.1621	3HR6_Crystal_1.6A	98.59	Buried_Core
-380	L	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-381	H	C_Domain	Mature_Shaft	None	None	-	12.98	0.058	0.0				0.058	3HR6_Crystal_1.6A	100.0	Buried_Core
-382	R	C_Domain	Mature_Shaft	None	None	-	11.44	0.0418	0.0				0.0418	3HR6_Crystal_1.6A	100.0	Buried_Core
-383	C	C_Domain	Mature_Shaft	None	Disulfide_Cys383	-	0.23	0.0014	0.0				0.0014	3HR6_Crystal_1.6A	100.0	Buried_Core
-384	E	C_Domain	Mature_Shaft	None	None	-	72.03	0.323	0.0632				0.323	3HR6_Crystal_1.6A	57.75	Exposed_Candidate
-385	A	C_Domain	Mature_Shaft	None	None	-	93.46	0.7245	0.2942				0.7245	3HR6_Crystal_1.6A	66.2	Exposed_Candidate
-386	D	C_Domain	Mature_Shaft	None	None	-	121.95	0.6318	0.3085				0.6318	3HR6_Crystal_1.6A	94.37	Exposed_Candidate
-387	G	C_Domain	Mature_Shaft	None	None	-	18.6	0.1788	0.08				0.1788	3HR6_Crystal_1.6A	100.0	Buried_Core
-388	S	C_Domain	Mature_Shaft	None	None	-	53.79	0.347	0.1005				0.347	3HR6_Crystal_1.6A	61.97	Exposed_Candidate
-389	L	C_Domain	Mature_Shaft	None	None	-	72.21	0.3593	0.024				0.3593	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-390	V	C_Domain	Mature_Shaft	None	None	-	15.1	0.0868	0.0				0.0868	3HR6_Crystal_1.6A	100.0	Buried_Core
-391	K	C_Domain	Mature_Shaft	None	None	-	186.46	0.7901	0.45				0.7901	3HR6_Crystal_1.6A	59.15	Exposed_Candidate
-392	S	C_Domain	Mature_Shaft	None	None	-	101.26	0.6533	0.4073				0.6533	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-393	D	C_Domain	Mature_Shaft	None	None	-	22.82	0.1182	0.0				0.1182	3HR6_Crystal_1.6A	98.59	Buried_Core
-394	P	C_Domain	Mature_Shaft	None	None	-	75.0	0.4717	0.0				0.4717	3HR6_Crystal_1.6A	60.56	Exposed_Candidate
-395	P	C_Domain	Mature_Shaft	None	None	-	51.27	0.3225	0.0532				0.3225	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-396	I	C_Domain	Mature_Shaft	None	None	-	3.67	0.0186	0.0				0.0186	3HR6_Crystal_1.6A	100.0	Buried_Core
-397	S	C_Domain	Mature_Shaft	None	None	-	28.83	0.186	0.0				0.186	3HR6_Crystal_1.6A	98.59	Buried_Core
-398	L	C_Domain	Mature_Shaft	None	None	-	5.61	0.0279	0.0				0.0279	3HR6_Crystal_1.6A	100.0	Buried_Core
-399	D	C_Domain	Mature_Shaft	None	None	-	91.26	0.4729	0.1665				0.4729	3HR6_Crystal_1.6A	54.93	Exposed_Candidate
-400	G	C_Domain	Mature_Shaft	None	None	-	52.76	0.5073	0.1868				0.5073	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-401	K	C_Domain	Mature_Shaft	None	None	-	130.72	0.5539	0.2923				0.5539	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-402	Q	C_Domain	Mature_Shaft	None	None	-	85.81	0.3814	0.2636				0.3814	3HR6_Crystal_1.6A	91.55	Exposed_Candidate
-403	E	C_Domain	Mature_Shaft	None	None	-	91.54	0.4105	0.1088				0.4105	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-404	F	C_Domain	Mature_Shaft	None	None	-	20.92	0.0872	0.0				0.0872	3HR6_Crystal_1.6A	100.0	Buried_Core
-405	V	C_Domain	Mature_Shaft	None	None	-	76.3	0.4385	0.0062				0.4385	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-406	T	C_Domain	Mature_Shaft	None	None	-	5.01	0.0292	0.0				0.0292	3HR6_Crystal_1.6A	100.0	Buried_Core
-407	G	C_Domain	Mature_Shaft	None	None	-	29.19	0.2807	0.0				0.2807	3HR6_Crystal_1.6A	64.79	Exposed_Candidate
-408	Q	C_Domain	Mature_Shaft	None	None	-	115.43	0.513	0.1686				0.513	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-409	D	C_Domain	Mature_Shaft	None	None	-	95.33	0.4939	0.0576				0.4939	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-410	G	C_Domain	Mature_Shaft	None	None	-	0.17	0.0016	0.0				0.0016	3HR6_Crystal_1.6A	100.0	Buried_Core
-411	K	C_Domain	Mature_Shaft	None	None	-	87.99	0.3728	0.1739				0.3728	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-412	A	C_Domain	Mature_Shaft	None	None	-	6.76	0.0524	0.0				0.0524	3HR6_Crystal_1.6A	100.0	Buried_Core
-413	V	C_Domain	Mature_Shaft	None	None	-	76.72	0.4409	0.0278				0.4409	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-414	L	C_Domain	Mature_Shaft	None	None	-	0.1	0.0005	0.0				0.0005	3HR6_Crystal_1.6A	100.0	Buried_Core
-415	S	C_Domain	Mature_Shaft	None	None	-	39.77	0.2566	0.0078				0.2566	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-416	G	C_Domain	Mature_Shaft	None	None	-	0.24	0.0023	0.0				0.0023	3HR6_Crystal_1.6A	100.0	Buried_Core
-417	I	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-418	H	C_Domain	Mature_Shaft	None	None	-	2.89	0.0129	0.0				0.0129	3HR6_Crystal_1.6A	100.0	Buried_Core
-419	L	C_Domain	Mature_Shaft	None	None	-	3.44	0.0171	0.0				0.0171	3HR6_Crystal_1.6A	100.0	Buried_Core
-420	G	C_Domain	Mature_Shaft	None	None	-	0.31	0.003	0.0				0.003	3HR6_Crystal_1.6A	100.0	Buried_Core
-421	T	C_Domain	Mature_Shaft	None	None	-	7.78	0.0452	0.0				0.0452	3HR6_Crystal_1.6A	100.0	Buried_Core
-422	L	C_Domain	Mature_Shaft	None	None	-	30.17	0.1501	0.0				0.1501	3HR6_Crystal_1.6A	100.0	Buried_Core
-423	Q	C_Domain	Mature_Shaft	None	None	-	15.38	0.0684	0.0097				0.0684	3HR6_Crystal_1.6A	100.0	Buried_Core
-424	L	C_Domain	Mature_Shaft	None	None	-	17.95	0.0893	0.0				0.0893	3HR6_Crystal_1.6A	100.0	Buried_Core
-425	E	C_Domain	Mature_Shaft	None	None	-	70.52	0.3163	0.1851				0.3163	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-426	S	C_Domain	Mature_Shaft	None	None	-	117.61	0.7588	0.4928				0.7588	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-427	N	C_Domain	Mature_Shaft	None	None	-	134.1	0.6877	0.4509				0.6877	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-428	V	C_Domain	Mature_Shaft	None	None	-	85.46	0.4911	0.3817				0.4911	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-429	M	C_Domain	Mature_Shaft	None	None	-	74.4	0.3321	0.043				0.3321	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-430	K	C_Domain	Mature_Shaft	None	None	-	101.86	0.4316	0.2974				0.4316	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-431	Y	C_Domain	Mature_Shaft	None	None	-	31.99	0.1216	0.0341				0.1216	3HR6_Crystal_1.6A	100.0	Buried_Core
-432	T	C_Domain	Mature_Shaft	None	None	-	58.87	0.3423	0.1622				0.3423	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-433	D	C_Domain	Mature_Shaft	None	None	-	58.74	0.3044	0.0				0.3044	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-434	A	C_Domain	Mature_Shaft	None	None	-	29.53	0.2289	0.0				0.2289	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-435	W	C_Domain	Mature_Shaft	None	None	-	4.68	0.0164	0.0				0.0164	3HR6_Crystal_1.6A	100.0	Buried_Core
-436	A	C_Domain	Mature_Shaft	None	None	-	69.13	0.5359	0.2277				0.5359	3HR6_Crystal_1.6A	91.55	Exposed_Candidate
-437	G	C_Domain	Mature_Shaft	None	None	-	77.54	0.7455	0.057				0.7455	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-438	K	C_Domain	Mature_Shaft	None	None	-	99.85	0.4231	0.1438				0.4231	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-439	G	C_Domain	Mature_Shaft	None	None	-	15.67	0.1507	0.0				0.1507	3HR6_Crystal_1.6A	100.0	Buried_Core
-440	T	C_Domain	Mature_Shaft	None	None	-	71.88	0.4179	0.0983				0.4179	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-441	E	C_Domain	Mature_Shaft	None	None	-	42.82	0.192	0.113				0.192	3HR6_Crystal_1.6A	60.56	Buried_Core
-442	F	C_Domain	Mature_Shaft	None	None	-	1.23	0.0051	0.0				0.0051	3HR6_Crystal_1.6A	100.0	Buried_Core
-443	C	C_Domain	Mature_Shaft	None	Disulfide_Cys443	-	0.0	0.0	0.0				0.0	3HR6_Crystal_1.6A	100.0	Buried_Core
-444	L	C_Domain	Mature_Shaft	None	None	-	0.26	0.0013	0.0053				0.0013	3HR6_Crystal_1.6A	100.0	Buried_Core
-445	V	C_Domain	Mature_Shaft	None	None	-	35.2	0.2023	0.0347				0.2023	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-446	E	C_Domain	Mature_Shaft	None	E_Box_Catalytic_Glu446	-	8.14	0.0365	0.0336				0.0365	3HR6_Crystal_1.6A	100.0	Buried_Core
-447	T	C_Domain	Mature_Shaft	None	None	-	62.01	0.3605	0.1394				0.3605	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-448	A	C_Domain	Mature_Shaft	None	None	-	43.32	0.3358	0.1591				0.3358	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-449	T	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	32.6	0.1895	0.1857				0.1895	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-450	A	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	9.79	0.0759	0.0426				0.0759	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-451	S	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	111.44	0.719	0.5258				0.719	3HR6_Crystal_1.6A	61.97	Excluded_Pilus_Junction
-452	G	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	63.94	0.6148	0.4485				0.6148	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-453	Y	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	26.46	0.1006	0.0733				0.1006	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-454	E	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	110.21	0.4942	0.2957				0.4942	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-455	L	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	87.27	0.4342	0.3647				0.4342	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-456	L	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	45.27	0.2252	0.0794				0.2252	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-457	P	C_Domain	Mature_Shaft	None	None	-	133.71	0.8409	0.6157				0.8409	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-458	K	C_Domain	Mature_Shaft	None	None	-	159.14	0.6743	0.5346				0.6743	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-459	P	C_Domain	Mature_Shaft	None	None	-	31.47	0.1979	0.0304				0.1979	3HR6_Crystal_1.6A	98.59	Buried_Core
-460	V	C_Domain	Mature_Shaft	None	None	-	37.98	0.2183	0.0069				0.2183	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-461	I	C_Domain	Mature_Shaft	None	None	-	72.29	0.367	0.1287				0.367	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-462	V	C_Domain	Mature_Shaft	None	None	-	1.91	0.011	0.0				0.011	3HR6_Crystal_1.6A	100.0	Buried_Core
-463	K	C_Domain	Mature_Shaft	None	None	-	151.78	0.6431	0.3745				0.6431	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-464	L	C_Domain	Mature_Shaft	None	None	-	5.0	0.0249	0.0				0.0249	3HR6_Crystal_1.6A	100.0	Buried_Core
-465	E	C_Domain	Mature_Shaft	None	None	-	117.27	0.5259	0.0913				0.5259	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-466	A	C_Domain	Mature_Shaft	None	None	-	8.18	0.0634	0.0				0.0634	3HR6_Crystal_1.6A	100.0	Buried_Core
-467	N	C_Domain	Mature_Shaft	None	None	-	72.37	0.3711	0.0634				0.3711	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-468	E	C_Domain	Mature_Shaft	None	None	-	111.76	0.5012	0.2408				0.5012	3HR6_Crystal_1.6A	87.32	Exposed_Candidate
-469	S	C_Domain	Mature_Shaft	None	None	-	83.88	0.5411	0.2197				0.5411	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-470	T	C_Domain	Mature_Shaft	None	None	-	17.27	0.1004	0.0				0.1004	3HR6_Crystal_1.6A	100.0	Buried_Core
-471	N	C_Domain	Mature_Shaft	None	None	-	108.24	0.5551	0.241				0.5551	3HR6_Crystal_1.6A	98.59	Exposed_Candidate
-472	V	C_Domain	Mature_Shaft	None	None	-	98.16	0.5642	0.2568				0.5642	3HR6_Crystal_1.6A	91.55	Exposed_Candidate
-473	L	C_Domain	Mature_Shaft	None	None	-	28.98	0.1442	0.0				0.1442	3HR6_Crystal_1.6A	100.0	Buried_Core
-474	V	C_Domain	Mature_Shaft	None	None	-	26.5	0.1523	0.0				0.1523	3HR6_Crystal_1.6A	100.0	Buried_Core
-475	E	C_Domain	Mature_Shaft	None	None	-	99.15	0.4446	0.0925				0.4446	3HR6_Crystal_1.6A	66.2	Exposed_Candidate
-476	Q	C_Domain	Mature_Shaft	None	None	-	63.34	0.2815	0.0291				0.2815	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-477	K	C_Domain	Mature_Shaft	None	None	-	117.17	0.4965	0.2052				0.4965	3HR6_Crystal_1.6A	64.79	Exposed_Candidate
-478	V	C_Domain	Mature_Shaft	None	None	-	13.71	0.0788	0.0				0.0788	3HR6_Crystal_1.6A	100.0	Buried_Core
-479	K	C_Domain	Mature_Shaft	None	None	-	143.52	0.6081	0.2719				0.6081	3HR6_Crystal_1.6A	100.0	Exposed_Candidate
-480	I	C_Domain	Mature_Shaft	None	None	-	9.98	0.0507	0.0				0.0507	3HR6_Crystal_1.6A	100.0	Buried_Core
-481	D	C_Domain	Mature_Shaft	None	None	-	52.13	0.2701	0.1451				0.2701	3HR6_Crystal_1.6A	63.38	Exposed_Candidate
-482	N	C_Domain	Mature_Shaft	None	Intradomain_Isopeptide_C_Asn482	-	0.04	0.0002	0.0				0.0002	3HR6_Crystal_1.6A	100.0	Buried_Core
-483	K	C_Domain	Mature_Shaft	C_Tail_Junction	None	-	115.23	0.4883	0.4107				0.4883	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-484	K	C_Domain	Mature_Shaft	C_Tail_Junction	None	-	153.06	0.6485	0.5208				0.6485	3HR6_Crystal_1.6A	100.0	Excluded_Pilus_Junction
-485	K	C_Domain	Mature_Shaft	C_Tail_Junction	None	-								Unmodeled	100.0	Excluded_Pilus_Junction
-486	N	C_Domain	Mature_Shaft	C_Tail_Junction	None	-								Unmodeled	100.0	Excluded_Pilus_Junction
-487	A	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-488	G	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-489	F	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-490	E	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-491	L	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-492	P	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-493	L	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-494	T	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-495	G	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-496	G	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-497	S	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-498	G	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-499	R	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	85.92	Excluded_Cleaved_Signal
-500	I	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-501	A	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-502	I	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-503	T	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-504	I	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-505	G	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-506	I	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-507	V	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-508	G	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-509	L	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-510	L	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-511	V	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-512	A	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-513	L	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	98.59	Excluded_Cleaved_Signal
-514	A	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-515	S	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-516	Y	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-517	V	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-518	L	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	60.56	Excluded_Cleaved_Signal
-519	S	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-520	R	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-521	R	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-522	K	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-523	D	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	83.1	Excluded_Cleaved_Signal
-524	N	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
-525	R	Sortase_CWSS	Cleaved	None	None	-								Unmodeled	100.0	Excluded_Cleaved_Signal
+pos	aa	domain	region_status	junction_mask	structural_staple	ss_dssp	asa_3hr6	rsa_3hr6_monomer	rsa_3hr6_filament	delta_rsa_filament	rsa_3hr6_biopython	rsa_3hr6_dssp	rsa_3htl_freesasa	rsa_7k7f_nmr	rsa_pilus_effective	rsa_source	cluster_consensus_pct	exposure_class
+1	M	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled		Excluded_Cleaved_Signal
+2	T	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled		Excluded_Cleaved_Signal
+3	A	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled		Excluded_Cleaved_Signal
+4	R	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled		Excluded_Cleaved_Signal
+5	G	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	76.81	Excluded_Cleaved_Signal
+6	C	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+7	R	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+8	L	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+9	A	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.57	Excluded_Cleaved_Signal
+10	T	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	97.14	Excluded_Cleaved_Signal
+11	L	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	97.14	Excluded_Cleaved_Signal
+12	A	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.57	Excluded_Cleaved_Signal
+13	T	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.57	Excluded_Cleaved_Signal
+14	T	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	95.71	Excluded_Cleaved_Signal
+15	L	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+16	T	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.57	Excluded_Cleaved_Signal
+17	F	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	87.14	Excluded_Cleaved_Signal
+18	F	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.57	Excluded_Cleaved_Signal
+19	V	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+20	S	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	95.71	Excluded_Cleaved_Signal
+21	N	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	90.0	Excluded_Cleaved_Signal
+22	V	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	84.29	Excluded_Cleaved_Signal
+23	T	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+24	L	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	88.57	Excluded_Cleaved_Signal
+25	A	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	70.0	Excluded_Cleaved_Signal
+26	S	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+27	V	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.59	Excluded_Cleaved_Signal
+28	F	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.59	Excluded_Cleaved_Signal
+29	A	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+30	E	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	94.37	Excluded_Cleaved_Signal
+31	E	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	94.37	Excluded_Cleaved_Signal
+32	S	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	80.28	Excluded_Cleaved_Signal
+33	Q	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	49.3	Excluded_Cleaved_Signal
+34	Y	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.59	Excluded_Cleaved_Signal
+35	H	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	97.18	Excluded_Cleaved_Signal
+36	A	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	95.77	Excluded_Cleaved_Signal
+37	V	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	61.97	Excluded_Cleaved_Signal
+38	Q	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	98.59	Excluded_Cleaved_Signal
+39	L	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+40	G	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+41	E	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+42	S	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+43	P	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+44	L	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	81.69	Excluded_Cleaved_Signal
+45	S	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	95.77	Excluded_Cleaved_Signal
+46	V	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+47	D	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	97.18	Excluded_Cleaved_Signal
+48	G	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	54.93	Excluded_Cleaved_Signal
+49	L	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+50	S	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+51	I	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	95.77	Excluded_Cleaved_Signal
+52	P	Signal_Peptide	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+53	E	N_Domain	Mature_Shaft	None	None	-				0.0				0.8804	0.8804	7K7F_NMR+3HR6_Filament	98.59	Exposed_Candidate
+54	R	N_Domain	Mature_Shaft	None	None	-	156.65	0.5717	0.5717	0.0	0.5464			0.5099	0.5099	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+55	T	N_Domain	Mature_Shaft	None	None	-	1.61	0.0094	0.1408	0.0	0.007			0.0473	0.0473	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+56	S	N_Domain	Mature_Shaft	None	None	-	0.46	0.003	0.003	0.0	0.0			0.0752	0.003	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+57	I	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0			0.002	0.0	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+58	A	N_Domain	Mature_Shaft	None	None	-	3.09	0.024	0.024	0.0	0.0			0.0808	0.024	7K7F_NMR+3HR6_Filament	90.14	Buried_Core
+59	V	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0			0.007	0.0	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+60	H	N_Domain	Mature_Shaft	None	None	-	11.97	0.0534	0.0414	0.012	0.0054			0.124	0.0414	7K7F_NMR+3HR6_Filament	97.18	Buried_Core
+61	A	N_Domain	Mature_Shaft	None	None	-	0.2	0.0016	0.0016	0.0	0.0			0.0007	0.0007	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+62	L	N_Domain	Mature_Shaft	None	None	-	13.14	0.0654	0.0654	0.0	0.0661			0.0038	0.0038	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+63	M	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	75.13	0.3354		0.0	0.2484			0.2529	0.2529	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+64	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	15.78	0.1518	0.1518	0.0	0.0581			0.1912	0.1518	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+65	L	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	75.38	0.375	0.375	0.0	0.2145			0.5281	0.375	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+66	P	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	52.4	0.3295	0.3295	0.0	0.1687			0.3533	0.3295	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+67	T	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	141.23	0.8211	0.8211	0.0	0.7932			0.6178	0.6178	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+68	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	110.81	1.0	1.0	0.0	1.0			0.8363	0.8363	7K7F_NMR+3HR6_Filament	83.1	Excluded_Pilus_Junction
+69	Q	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.3852	0.3852	7K7F_NMR+3HR6_Filament	95.77	Excluded_Pilus_Junction
+70	P	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.6338	0.6338	7K7F_NMR+3HR6_Filament	98.59	Excluded_Pilus_Junction
+71	A	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.5222	0.5222	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+72	N	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.2192	0.2192	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+73	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.4341	0.4341	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+74	T	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.4609	0.4609	7K7F_NMR+3HR6_Filament	81.69	Excluded_Pilus_Junction
+75	K	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.5531	0.5531	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+76	L	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.3138	0.3138	7K7F_NMR+3HR6_Filament	78.87	Excluded_Pilus_Junction
+77	D	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.6252	0.6252	7K7F_NMR+3HR6_Filament	97.18	Excluded_Pilus_Junction
+78	S	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.3996	0.3996	7K7F_NMR+3HR6_Filament	97.18	Excluded_Pilus_Junction
+79	I	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-				0.0				0.2971	0.2971	7K7F_NMR+3HR6_Filament	52.11	Excluded_Pilus_Junction
+80	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	130.05	1.0	0.5566	0.4434	1.0			0.5041	0.5041	7K7F_NMR+3HR6_Filament	49.3	Excluded_Pilus_Junction
+81	L	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	66.57	0.3312	0.2297	0.1015	0.307			0.3319	0.2297	7K7F_NMR+3HR6_Filament	50.7	Excluded_Pilus_Junction
+82	P	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	68.12	0.4285	0.0135	0.415	0.4177			0.5627	0.0135	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+83	K	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	107.43	0.4552	0.1075	0.3477	0.3838			0.3589	0.1075	7K7F_NMR+3HR6_Filament	77.46	Excluded_Pilus_Junction
+84	V	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	19.79	0.1137	0.0813	0.0324	0.0208			0.1776	0.0813	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+85	D	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	66.39	0.344	0.0949	0.2491	0.1674			0.473	0.0949	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+86	G	N_Domain	Mature_Shaft	AB_Latch_Loop	None	-	9.11	0.0876	0.0876	0.0	0.0			0.4083	0.0876	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+87	M	N_Domain	Mature_Shaft	None	None	-	0.4	0.0018	0.0018	0.0	0.0			0.0394	0.0018	7K7F_NMR+3HR6_Filament	77.46	Buried_Core
+88	S	N_Domain	Mature_Shaft	None	None	-	1.59	0.0103	0.0103	0.0	0.0138			0.0646	0.0103	7K7F_NMR+3HR6_Filament	61.97	Buried_Core
+89	F	N_Domain	Mature_Shaft	None	None	-	0.13	0.0005	0.0005	0.0	0.0			0.0141	0.0005	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+90	T	N_Domain	Mature_Shaft	None	None	-	3.26	0.019	0.019	0.0	0.0062			0.0307	0.019	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+91	L	N_Domain	Mature_Shaft	None	None	-	0.01	0.0	0.0	0.0	0.006			0.004	0.0	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+92	Y	N_Domain	Mature_Shaft	None	None	-	16.61	0.0632	0.0632	0.0	0.0204			0.1519	0.0632	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+93	R	N_Domain	Mature_Shaft	None	None	-	68.72	0.2508	0.2508	0.0	0.2337			0.2738	0.2508	7K7F_NMR+3HR6_Filament	98.59	Exposed_Candidate
+94	V	N_Domain	Mature_Shaft	None	None	-	4.89	0.0281	0.0281	0.0	0.02			0.0285	0.0281	7K7F_NMR+3HR6_Filament	98.59	Buried_Core
+95	N	N_Domain	Mature_Shaft	None	None	-	47.02	0.2411	0.2411	0.0	0.1163			0.3157	0.2411	7K7F_NMR+3HR6_Filament	98.59	Exposed_Candidate
+96	E	N_Domain	Mature_Shaft	None	None	-	172.89	0.7753	0.7753	0.0	0.6293			0.7055	0.7055	7K7F_NMR+3HR6_Filament	78.87	Exposed_Candidate
+97	I	N_Domain	Mature_Shaft	None	None	-	22.99	0.1167	0.1167	0.0	0.1219			0.0613	0.0613	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+98	D	N_Domain	Mature_Shaft	None	None	-	73.75	0.3821	0.3623	0.0198	0.2833			0.4235	0.3623	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+99	L	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	37.06	0.1844	0.1371	0.0473	0.044			0.0777	0.0777	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+100	T	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	122.65	0.7131	0.2431	0.47	0.6009			0.5645	0.2431	7K7F_NMR+3HR6_Filament	97.18	Excluded_Pilus_Junction
+101	T	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	57.55	0.3346	0.2942	0.0404	0.2855			0.4382	0.2942	7K7F_NMR+3HR6_Filament	80.28	Excluded_Pilus_Junction
+102	Q	N_Domain	Mature_Shaft	N_Alpha1_Interface	None	-	128.03	0.569	0.569	0.0	0.5505			0.6204	0.569	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+103	A	N_Domain	Mature_Shaft	None	None	-	85.65	0.664	0.664	0.0	0.5925			0.5267	0.5267	7K7F_NMR+3HR6_Filament	52.11	Exposed_Candidate
+104	G	N_Domain	Mature_Shaft	None	None	-	5.75	0.0553	0.0553	0.0	0.0			0.0647	0.0553	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+105	W	N_Domain	Mature_Shaft	None	None	-	147.48	0.5175	0.359	0.1585	0.4161			0.4258	0.359	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+106	D	N_Domain	Mature_Shaft	None	None	-	69.2	0.3585	0.3585	0.0	0.375			0.4486	0.3585	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+107	A	N_Domain	Mature_Shaft	None	None	-	40.24	0.312	0.312	0.0	0.2747			0.3882	0.312	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+108	A	N_Domain	Mature_Shaft	None	None	-	21.35	0.1655	0.1655	0.0	0.2026			0.0123	0.0123	7K7F_NMR+3HR6_Filament	98.59	Buried_Core
+109	S	N_Domain	Mature_Shaft	None	None	-	94.45	0.6094	0.6094	0.0	0.6019			0.458	0.458	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+110	K	N_Domain	Mature_Shaft	None	None	-	173.35	0.7345	0.7345	0.0	0.6964			0.5499	0.5499	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+111	I	N_Domain	Mature_Shaft	None	None	-	42.97	0.2181	0.2181	0.0	0.2218			0.1822	0.1822	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+112	K	N_Domain	Mature_Shaft	None	None	-	125.46	0.5316	0.5316	0.0	0.4958			0.3993	0.3993	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+113	L	N_Domain	Mature_Shaft	None	None	-	71.36	0.355	0.355	0.0	0.2061			0.3792	0.355	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+114	E	N_Domain	Mature_Shaft	None	None	-	104.2	0.4673	0.4673	0.0	0.4954			0.5577	0.4673	7K7F_NMR+3HR6_Filament	90.14	Exposed_Candidate
+115	E	N_Domain	Mature_Shaft	None	None	-	79.7	0.3574	0.3574	0.0	0.3762			0.2628	0.2628	7K7F_NMR+3HR6_Filament	69.01	Exposed_Candidate
+116	L	N_Domain	Mature_Shaft	None	None	-	5.22	0.026	0.026	0.0	0.03			0.0047	0.0047	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+117	Y	N_Domain	Mature_Shaft	None	None	-	25.02	0.0951	0.0951	0.0	0.0693			0.2026	0.0951	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+118	T	N_Domain	Mature_Shaft	None	None	-	61.27	0.3562	0.3562	0.0	0.3421			0.4822	0.3562	7K7F_NMR+3HR6_Filament	60.56	Exposed_Candidate
+119	N	N_Domain	Mature_Shaft	None	None	-	140.98	0.723	0.723	0.0	0.6652			0.6756	0.6756	7K7F_NMR+3HR6_Filament	90.14	Exposed_Candidate
+120	G	N_Domain	Mature_Shaft	None	None	-	50.23	0.483	0.483	0.0	0.2169			0.3711	0.3711	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+121	H	N_Domain	Mature_Shaft	None	None	-	87.87	0.3923	0.3923	0.0	0.399			0.5616	0.3923	7K7F_NMR+3HR6_Filament	43.66	Exposed_Candidate
+122	P	N_Domain	Mature_Shaft	None	None	-	48.29	0.3037	0.3037	0.0	0.167			0.2988	0.2988	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+123	T	N_Domain	Mature_Shaft	None	None	-	32.62	0.1897	0.1897	0.0	0.0702			0.2631	0.1897	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+124	D	N_Domain	Mature_Shaft	None	None	-	132.1	0.6844	0.6844	0.0	0.5369			0.6829	0.6829	7K7F_NMR+3HR6_Filament	56.34	Exposed_Candidate
+125	K	N_Domain	Mature_Shaft	None	None	-	98.54	0.4176	0.4176	0.0	0.3601			0.3416	0.3416	7K7F_NMR+3HR6_Filament	90.14	Exposed_Candidate
+126	V	N_Domain	Mature_Shaft	None	None	-	14.26	0.082	0.082	0.0	0.0308			0.0933	0.082	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+127	T	N_Domain	Mature_Shaft	None	None	-	69.99	0.4069	0.4069	0.0	0.2699			0.3949	0.3949	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+128	K	N_Domain	Mature_Shaft	None	None	-	116.75	0.4947	0.4947	0.0	0.4208			0.55	0.4947	7K7F_NMR+3HR6_Filament	98.59	Exposed_Candidate
+129	V	N_Domain	Mature_Shaft	None	None	-	54.64	0.314	0.314	0.0	0.3097			0.2837	0.2837	7K7F_NMR+3HR6_Filament	98.59	Exposed_Candidate
+130	A	N_Domain	Mature_Shaft	None	None	-	32.82	0.2544	0.2544	0.0	0.1498			0.2491	0.2491	7K7F_NMR+3HR6_Filament	49.3	Exposed_Candidate
+131	T	N_Domain	Mature_Shaft	None	None	-	64.03	0.3722		0.0	0.3665			0.3979	0.3979	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+132	K	N_Domain	Mature_Shaft	None	None	-	81.41	0.345	0.345	0.0	0.1523			0.5103	0.345	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+133	K	N_Domain	Mature_Shaft	None	None	-	81.55	0.3455	0.3455	0.0	0.1552			0.5523	0.3455	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+134	T	N_Domain	Mature_Shaft	None	None	-	1.31	0.0076	0.0076	0.0	0.0			0.0116	0.0076	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+135	E	N_Domain	Mature_Shaft	None	None	-	133.05	0.5966	0.5961	0.0005	0.4028			0.5652	0.5652	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+136	G	N_Domain	Mature_Shaft	None	None	-	68.54	0.659	0.3204	0.3386	0.5651			0.585	0.3204	7K7F_NMR+3HR6_Filament	87.32	Excluded_Pilus_Junction
+137	G	N_Domain	Mature_Shaft	None	None	-	7.0	0.0673	0.0	0.0673	0.0454			0.011	0.0	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+138	V	N_Domain	Mature_Shaft	None	None	-	42.49	0.2442	0.2357	0.0085	0.0763			0.4025	0.2357	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+139	A	N_Domain	Mature_Shaft	None	None	-	1.31	0.0101	0.0101	0.0	0.0			0.0869	0.0101	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+140	K	N_Domain	Mature_Shaft	None	None	-	90.82	0.3848	0.3848	0.0	0.1777			0.5932	0.3848	7K7F_NMR+3HR6_Filament	95.77	Exposed_Candidate
+141	F	N_Domain	Mature_Shaft	None	None	-	4.26	0.0177	0.0177	0.0	0.005			0.0572	0.0177	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+142	D	N_Domain	Mature_Shaft	None	None	-	93.36	0.4837	0.4837	0.0	0.3262			0.4794	0.4794	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+143	N	N_Domain	Mature_Shaft	None	None	-	101.55	0.5208	0.5208	0.0	0.4997			0.5849	0.5208	7K7F_NMR+3HR6_Filament	81.69	Exposed_Candidate
+144	L	N_Domain	Mature_Shaft	None	None	-	7.77	0.0387	0.0387	0.0	0.0421			0.0552	0.0387	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+145	T	N_Domain	Mature_Shaft	None	None	-	55.62	0.3234	0.3234	0.0	0.3018			0.3709	0.3234	7K7F_NMR+3HR6_Filament	76.06	Exposed_Candidate
+146	P	N_Domain	Mature_Shaft	None	None	-	80.05	0.5034	0.5034	0.0	0.3492			0.2975	0.2975	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+147	A	N_Domain	Mature_Shaft	None	None	-	11.05	0.0857	0.0857	0.0	0.0187			0.0366	0.0366	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+148	L	N_Domain	Mature_Shaft	None	None	-	8.84	0.044	0.044	0.0	0.0481			0.0025	0.0025	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+149	Y	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0			0.0053	0.0	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+150	L	N_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0			0.0101	0.0	7K7F_NMR+3HR6_Filament	98.59	Buried_Core
+151	V	N_Domain	Mature_Shaft	None	None	-	0.04	0.0002	0.0002	0.0	0.0069			0.0051	0.0002	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+152	V	N_Domain	Mature_Shaft	None	None	-	1.39	0.008	0.008	0.0	0.0			0.1213	0.008	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+153	Q	N_Domain	Mature_Shaft	None	None	-	2.01	0.0089	0.0089	0.0	0.0			0.0558	0.0089	7K7F_NMR+3HR6_Filament	98.59	Buried_Core
+154	E	N_Domain	Mature_Shaft	None	None	-	44.16	0.198	0.198	0.0	0.0			0.2437	0.198	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+155	L	N_Domain	Mature_Shaft	None	None	-	25.83	0.1285	0.1285	0.0	0.006			0.5861	0.1285	7K7F_NMR+3HR6_Filament	85.92	Buried_Core
+156	N	N_Domain	Mature_Shaft	None	None	-	34.15	0.1751	0.1751	0.0	0.0623			0.5381	0.1751	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+157	G	N_Domain	Mature_Shaft	None	None	-	6.73	0.0647	0.0647	0.0	0.0			0.5149	0.0647	7K7F_NMR+3HR6_Filament	95.77	Buried_Core
+158	A	N_Domain	Mature_Shaft	None	None	-	57.51	0.4458	0.4458	0.0	0.2224			0.2385	0.2385	7K7F_NMR+3HR6_Filament	76.06	Exposed_Candidate
+159	E	N_Domain	Mature_Shaft	None	None	-	89.48	0.4013	0.4013	0.0	0.1628			0.6893	0.4013	7K7F_NMR+3HR6_Filament	97.18	Exposed_Candidate
+160	A	N_Domain	Mature_Shaft	None	None	-	4.65	0.036	0.036	0.0	0.0			0.5923	0.036	7K7F_NMR+3HR6_Filament	95.77	Buried_Core
+161	V	N_Domain	Mature_Shaft	None	None	-	12.79	0.0735	0.0735	0.0	0.0			0.0971	0.0735	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+162	V	N_Domain	Mature_Shaft	None	None	-	16.73	0.0962	0.0962	0.0	0.0			0.3241	0.0962	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+163	R	N_Domain	Mature_Shaft	None	None	-	28.19	0.1029	0.1029	0.0	0.008			0.4747	0.1029	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+164	S	N_Domain	Mature_Shaft	None	None	-	9.56	0.0617	0.0617	0.0	0.0156			0.0598	0.0598	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+165	Q	N_Domain	Mature_Shaft	None	None	-	94.72	0.421	0.421	0.0	0.0381			0.5039	0.421	7K7F_NMR+3HR6_Filament	100.0	Exposed_Candidate
+166	P	N_Domain	Mature_Shaft	None	None	-	21.03	0.1323	0.1323	0.0	0.0456			0.2994	0.1323	7K7F_NMR+3HR6_Filament	98.59	Buried_Core
+167	F	N_Domain	Mature_Shaft	None	None	-	46.13	0.1922	0.1922	0.0	0.0855			0.0206	0.0206	7K7F_NMR+3HR6_Filament	100.0	Buried_Core
+168	L	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	59.55	0.2963	0.2963	0.0	0.1195			0.0448	0.0448	7K7F_NMR+3HR6_Filament	95.77	Excluded_Pilus_Junction
+169	V	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	5.32	0.0306	0.0306	0.0	0.0			0.0059	0.0059	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+170	A	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	23.96	0.1858	0.1858	0.0	0.0094			0.0594	0.0594	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+171	A	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	2.54	0.0197	0.0197	0.0	0.0			0.0017	0.0017	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+172	P	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	32.08	0.2017	0.1949	0.0068	0.0152			0.0999	0.0999	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+173	Q	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	60.68	0.2697	0.2238	0.0459	0.0952			0.1336	0.1336	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+174	T	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	80.49	0.468	0.0427	0.4253	0.2954			0.1866	0.0427	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+175	N	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	41.09	0.2107	0.2019	0.0088	0.2067			0.1439	0.1439	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+176	P	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	123.28	0.7754	0.4853	0.2901	0.4969			0.7185	0.4853	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+177	T	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	113.41	0.6594	0.4557	0.2037	0.6377			0.6502	0.4557	7K7F_NMR+3HR6_Filament	94.37	Excluded_Pilus_Junction
+178	G	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	52.92	0.5088	0.0	0.5088	0.4833			0.4529	0.0	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+179	D	N_Domain	Mature_Shaft	Signal_Groove_BetaF	None	-	124.94	0.6473	0.52	0.1273	0.6775			0.564	0.52	7K7F_NMR+3HR6_Filament	52.11	Excluded_Pilus_Junction
+180	G	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	40.86	0.3929	0.0645	0.3284	0.1779			0.4127	0.0645	7K7F_NMR+3HR6_Filament	98.59	Excluded_Pilus_Junction
+181	W	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	172.26	0.6044	0.2473	0.3571	0.2251			0.3979	0.2473	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+182	L	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	51.91	0.2583	0.2583	0.0	0.0961			0.3084	0.2583	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+183	Q	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	67.58	0.3003	0.3003	0.0	0.1053			0.4431	0.3003	7K7F_NMR+3HR6_Filament	77.46	Excluded_Pilus_Junction
+184	D	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	67.42	0.3493	0.3493	0.0	0.195			0.3187	0.3187	7K7F_NMR+3HR6_Filament	81.69	Excluded_Pilus_Junction
+185	V	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	3.13	0.018	0.018	0.0	0.0			0.0184	0.018	7K7F_NMR+3HR6_Filament	98.59	Excluded_Pilus_Junction
+186	H	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	92.77	0.4142	0.4142	0.0	0.0739			0.2445	0.2445	7K7F_NMR+3HR6_Filament	98.59	Excluded_Pilus_Junction
+187	V	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	19.93	0.1145	0.1145	0.0	0.0278			0.0171	0.0171	7K7F_NMR+3HR6_Filament	98.59	Excluded_Pilus_Junction
+188	Y	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	95.91	0.3647	0.3647	0.0	0.2371			0.0798	0.0798	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+189	P	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	12.92	0.0813	0.0813	0.0	0.0828			0.0172	0.0172	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+190	K	N_Domain	Mature_Shaft	Pilin_Motif_K190	Interpilin_Isopeptide_Lys190	-	65.48	0.2775	0.2775	0.0	0.2358			0.0367	0.0367	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+191	H	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	1.74	0.0078	0.0078	0.0	0.0			0.0153	0.0078	7K7F_NMR+3HR6_Filament	94.37	Excluded_Pilus_Junction
+192	Q	N_Domain	Mature_Shaft	Pilin_Motif_K190	None	-	13.27	0.059	0.059	0.0	0.0			0.2235	0.059	7K7F_NMR+3HR6_Filament	100.0	Excluded_Pilus_Junction
+193	A	M_Domain	Mature_Shaft	None	None	-	48.13	0.3731	0.3731	0.0	0.0655			0.3547	0.3731	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+194	L	M_Domain	Mature_Shaft	None	None	-	8.03	0.04	0.04	0.0	0.006			0.4829	0.04	3HR6_Filament_1.6A	100.0	Buried_Core
+195	S	M_Domain	Mature_Shaft	None	None	-	57.31	0.3697	0.3697	0.0	0.1046			0.9959	0.3697	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+196	E	M_Domain	Mature_Shaft	None	None	-	90.43	0.4055	0.4055	0.0	0.0102				0.4055	3HR6_Filament_1.6A	67.61	Exposed_Candidate
+197	P	M_Domain	Mature_Shaft	None	None	-	1.3	0.0082	0.0082	0.0	0.0				0.0082	3HR6_Filament_1.6A	98.59	Buried_Core
+198	V	M_Domain	Mature_Shaft	None	None	-	54.59	0.3137	0.3137	0.0	0.0				0.3137	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+199	K	M_Domain	Mature_Shaft	None	Intradomain_Isopeptide_M_Lys199	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+200	T	M_Domain	Mature_Shaft	None	None	-	25.91	0.1506	0.1506	0.0	0.007				0.1506	3HR6_Filament_1.6A	100.0	Buried_Core
+201	A	M_Domain	Mature_Shaft	None	None	-	12.35	0.0958	0.0958	0.0	0.0				0.0958	3HR6_Filament_1.6A	100.0	Buried_Core
+202	V	M_Domain	Mature_Shaft	None	None	-	60.16	0.3457	0.3457	0.0	0.0069				0.3457	3HR6_Filament_1.6A	97.18	Exposed_Candidate
+203	D	M_Domain	Mature_Shaft	None	None	-	50.3	0.2606	0.2606	0.0	0.0				0.2606	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+204	P	M_Domain	Mature_Shaft	None	Ca2+_Asp204	-	41.88	0.2634	0.2634	0.0	0.0067				0.2634	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+205	D	M_Domain	Mature_Shaft	None	Ca2+_Asp205	-	74.19	0.3844	0.3844	0.0	0.1728				0.3844	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+206	A	M_Domain	Mature_Shaft	None	None	-	96.31	0.7466	0.7466	0.0	0.3514				0.7466	3HR6_Filament_1.6A	69.01	Exposed_Candidate
+207	T	M_Domain	Mature_Shaft	None	None	-	116.55	0.6776	0.6776	0.0	0.3148				0.6776	3HR6_Filament_1.6A	95.77	Exposed_Candidate
+208	Q	M_Domain	Mature_Shaft	None	Ca2+_Gln208	-	15.34	0.0682	0.0682	0.0	0.0				0.0682	3HR6_Filament_1.6A	100.0	Buried_Core
+209	P	M_Domain	Mature_Shaft	None	None	-	25.67	0.1614	0.1614	0.0	0.0				0.1614	3HR6_Filament_1.6A	100.0	Buried_Core
+210	G	M_Domain	Mature_Shaft	None	Ca2+_Gly210	-	4.09	0.0393	0.0393	0.0	0.0				0.0393	3HR6_Filament_1.6A	100.0	Buried_Core
+211	F	M_Domain	Mature_Shaft	None	None	-	5.4	0.0225	0.0225	0.0	0.0				0.0225	3HR6_Filament_1.6A	100.0	Buried_Core
+212	S	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+213	V	M_Domain	Mature_Shaft	None	None	-	7.19	0.0413	0.0413	0.0	0.0				0.0413	3HR6_Filament_1.6A	100.0	Buried_Core
+214	G	M_Domain	Mature_Shaft	None	None	-	51.47	0.4949	0.4949	0.0	0.0				0.4949	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+215	E	M_Domain	Mature_Shaft	None	Ca2+_Glu215	-	41.39	0.1856	0.1856	0.0	0.0				0.1856	3HR6_Filament_1.6A	100.0	Buried_Core
+216	N	M_Domain	Mature_Shaft	None	None	-	65.5	0.3359	0.3359	0.0	0.0				0.3359	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+217	V	M_Domain	Mature_Shaft	None	None	-	0.04	0.0002	0.0002	0.0	0.0				0.0002	3HR6_Filament_1.6A	100.0	Buried_Core
+218	K	M_Domain	Mature_Shaft	None	None	-	51.39	0.2177	0.2177	0.0	0.0139				0.2177	3HR6_Filament_1.6A	49.3	Exposed_Candidate
+219	Y	M_Domain	Mature_Shaft	None	None	-	0.31	0.0012	0.0012	0.0	0.0046				0.0012	3HR6_Filament_1.6A	100.0	Buried_Core
+220	R	M_Domain	Mature_Shaft	None	None	-	80.18	0.2926	0.2926	0.0	0.0044				0.2926	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+221	V	M_Domain	Mature_Shaft	None	None	-	1.17	0.0067	0.0067	0.0	0.0139				0.0067	3HR6_Filament_1.6A	100.0	Buried_Core
+222	A	M_Domain	Mature_Shaft	None	None	-	6.35	0.0492	0.0492	0.0	0.0				0.0492	3HR6_Filament_1.6A	97.18	Buried_Core
+223	T	M_Domain	Mature_Shaft	None	None	-	0.41	0.0024	0.0024	0.0	0.0				0.0024	3HR6_Filament_1.6A	100.0	Buried_Core
+224	K	M_Domain	Mature_Shaft	None	None	-	94.31	0.3996	0.3996	0.0	0.0529				0.3996	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+225	I	M_Domain	Mature_Shaft	None	None	-	0.3	0.0015	0.0015	0.0	0.0				0.0015	3HR6_Filament_1.6A	100.0	Buried_Core
+226	P	M_Domain	Mature_Shaft	None	None	-	15.24	0.0959	0.0959	0.0	0.0				0.0959	3HR6_Filament_1.6A	100.0	Buried_Core
+227	E	M_Domain	Mature_Shaft	None	None	-	77.11	0.3458	0.3458	0.0	0.0673				0.3458	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+228	I	M_Domain	Mature_Shaft	None	None	-	11.41	0.0579	0.0579	0.0	0.0				0.0579	3HR6_Filament_1.6A	100.0	Buried_Core
+229	A	M_Domain	Mature_Shaft	None	None	-	14.24	0.1104	0.1104	0.0	0.0				0.1104	3HR6_Filament_1.6A	94.37	Buried_Core
+230	S	M_Domain	Mature_Shaft	None	None	-	83.13	0.5363		0.0	0.2725					3HR6_Filament_1.6A	57.75	Unmodeled_Flexible_Loop
+231	N	M_Domain	Mature_Shaft	None	None	-	149.21	0.7652	0.7652	0.0	0.7382				0.7652	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+232	T	M_Domain	Mature_Shaft	None	None	-	35.8	0.2081	0.2081	0.0	0.0				0.2081	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+233	K	M_Domain	Mature_Shaft	None	None	-	83.49	0.3538	0.3538	0.0	0.2165				0.3538	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+234	F	M_Domain	Mature_Shaft	None	None	-	8.27	0.0344	0.0344	0.0	0.0				0.0344	3HR6_Filament_1.6A	100.0	Buried_Core
+235	E	M_Domain	Mature_Shaft	None	None	-	76.19	0.3416	0.3416	0.0	0.0415				0.3416	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+236	G	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	97.18	Buried_Core
+237	F	M_Domain	Mature_Shaft	None	None	-	0.16	0.0007	0.0007	0.0	0.0				0.0007	3HR6_Filament_1.6A	100.0	Buried_Core
+238	T	M_Domain	Mature_Shaft	None	None	-	1.94	0.0113	0.0113	0.0	0.0				0.0113	3HR6_Filament_1.6A	100.0	Buried_Core
+239	V	M_Domain	Mature_Shaft	None	None	-	4.64	0.0267	0.0267	0.0	0.0331				0.0267	3HR6_Filament_1.6A	100.0	Buried_Core
+240	A	M_Domain	Mature_Shaft	None	None	-	0.09	0.0007	0.0007	0.0	0.0				0.0007	3HR6_Filament_1.6A	98.59	Buried_Core
+241	D	M_Domain	Mature_Shaft	None	Catalytic_Asp241	-	3.6	0.0187	0.0187	0.0	0.0313				0.0187	3HR6_Filament_1.6A	100.0	Buried_Core
+242	K	M_Domain	Mature_Shaft	None	None	-	22.47	0.0952	0.0952	0.0	0.0093				0.0952	3HR6_Filament_1.6A	100.0	Buried_Core
+243	L	M_Domain	Mature_Shaft	None	None	-	0.14	0.0007	0.0007	0.0	0.0				0.0007	3HR6_Filament_1.6A	100.0	Buried_Core
+244	P	M_Domain	Mature_Shaft	None	None	-	9.8	0.0616	0.0616	0.0	0.0				0.0616	3HR6_Filament_1.6A	100.0	Buried_Core
+245	A	M_Domain	Mature_Shaft	None	None	-	29.74	0.2305	0.2305	0.0	0.0				0.2305	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+246	E	M_Domain	Mature_Shaft	None	None	-	29.42	0.1319	0.1319	0.0	0.0				0.1319	3HR6_Filament_1.6A	100.0	Buried_Core
+247	L	M_Domain	Mature_Shaft	None	None	-	10.8	0.0537	0.0537	0.0	0.0				0.0537	3HR6_Filament_1.6A	100.0	Buried_Core
+248	G	M_Domain	Mature_Shaft	None	None	-	18.79	0.1807	0.1807	0.0	0.0				0.1807	3HR6_Filament_1.6A	97.18	Buried_Core
+249	K	M_Domain	Mature_Shaft	None	None	-	123.75	0.5244	0.5244	0.0	0.2952				0.5244	3HR6_Filament_1.6A	78.87	Exposed_Candidate
+250	P	M_Domain	Mature_Shaft	None	None	-	7.84	0.0493	0.0493	0.0	0.0278				0.0493	3HR6_Filament_1.6A	98.59	Buried_Core
+251	D	M_Domain	Mature_Shaft	None	None	-	55.07	0.2853	0.2853	0.0	0.152				0.2853	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+252	T	M_Domain	Mature_Shaft	None	None	-	101.96	0.5928		0.0	0.1723					3HR6_Filament_1.6A	87.32	Unmodeled_Flexible_Loop
+253	N	M_Domain	Mature_Shaft	None	None	-	136.42	0.6996	0.6996	0.0	0.5077				0.6996	3HR6_Filament_1.6A	77.46	Exposed_Candidate
+254	K	M_Domain	Mature_Shaft	None	None	-	97.74	0.4141	0.4141	0.0	0.2501				0.4141	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+255	I	M_Domain	Mature_Shaft	None	None	-	22.35	0.1135	0.1135	0.0	0.0				0.1135	3HR6_Filament_1.6A	100.0	Buried_Core
+256	T	M_Domain	Mature_Shaft	None	None	-	65.36	0.38	0.38	0.0	0.1123				0.38	3HR6_Filament_1.6A	66.2	Exposed_Candidate
+257	V	M_Domain	Mature_Shaft	None	None	-	20.5	0.1178	0.1178	0.0	0.0				0.1178	3HR6_Filament_1.6A	94.37	Buried_Core
+258	T	M_Domain	Mature_Shaft	None	None	-	39.09	0.2273	0.2273	0.0	0.0491				0.2273	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+259	L	M_Domain	Mature_Shaft	None	None	-	10.59	0.0527	0.0527	0.0	0.0				0.0527	3HR6_Filament_1.6A	100.0	Buried_Core
+260	G	M_Domain	Mature_Shaft	None	None	-	39.85	0.3831	0.3831	0.0	0.1765				0.3831	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+261	G	M_Domain	Mature_Shaft	None	None	-	67.56	0.6496	0.6496	0.0	0.3351				0.6496	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+262	K	M_Domain	Mature_Shaft	None	None	-	142.54	0.604	0.604	0.0	0.3739				0.604	3HR6_Filament_1.6A	52.11	Exposed_Candidate
+263	P	M_Domain	Mature_Shaft	None	None	-	116.81	0.7346	0.7346	0.0	0.6429				0.7346	3HR6_Filament_1.6A	84.51	Exposed_Candidate
+264	I	M_Domain	Mature_Shaft	None	None	-	25.49	0.1294	0.1294	0.0	0.0605				0.1294	3HR6_Filament_1.6A	90.14	Buried_Core
+265	N	M_Domain	Mature_Shaft	None	None	-	97.12	0.498	0.498	0.0	0.2902				0.498	3HR6_Filament_1.6A	87.32	Exposed_Candidate
+266	S	M_Domain	Mature_Shaft	None	None	-	92.37	0.5959	0.5959	0.0	0.4551				0.5959	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+267	T	M_Domain	Mature_Shaft	None	None	-	134.1	0.7797	0.7797	0.0	0.4468				0.7797	3HR6_Filament_1.6A	87.32	Exposed_Candidate
+268	D	M_Domain	Mature_Shaft	None	None	-	14.25	0.0738	0.0738	0.0	0.0278				0.0738	3HR6_Filament_1.6A	100.0	Buried_Core
+269	V	M_Domain	Mature_Shaft	None	None	-	20.2	0.1161	0.1161	0.0	0.0062				0.1161	3HR6_Filament_1.6A	74.65	Buried_Core
+270	S	M_Domain	Mature_Shaft	None	None	-	46.22	0.2982	0.2982	0.0	0.0847				0.2982	3HR6_Filament_1.6A	60.56	Exposed_Candidate
+271	V	M_Domain	Mature_Shaft	None	None	-	65.97	0.3792	0.3792	0.0	0.1455				0.3792	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+272	Q	M_Domain	Mature_Shaft	None	None	-	78.21	0.3476		0.0	0.2558					3HR6_Filament_1.6A	100.0	Unmodeled_Flexible_Loop
+273	T	M_Domain	Mature_Shaft	None	None	-	51.04	0.2967	0.2967	0.0	0.0319				0.2967	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+274	Y	M_Domain	Mature_Shaft	None	None	-	20.97	0.0797	0.0797	0.0	0.0046				0.0797	3HR6_Filament_1.6A	100.0	Buried_Core
+275	Q	M_Domain	Mature_Shaft	None	None	-	88.32	0.3926	0.3926	0.0	0.0869				0.3926	3HR6_Filament_1.6A	81.69	Exposed_Candidate
+276	V	M_Domain	Mature_Shaft	None	None	-	49.86	0.2866	0.2866	0.0	0.0208				0.2866	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+277	G	M_Domain	Mature_Shaft	None	None	-	71.46	0.6871	0.6871	0.0	0.2748				0.6871	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+278	D	M_Domain	Mature_Shaft	None	None	-	111.83	0.5794	0.5794	0.0	0.2448				0.5794	3HR6_Filament_1.6A	85.92	Exposed_Candidate
+279	R	M_Domain	Mature_Shaft	None	None	-	59.5	0.2171	0.2171	0.0	0.008				0.2171	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+280	T	M_Domain	Mature_Shaft	None	None	-	6.28	0.0365	0.0365	0.0	0.0				0.0365	3HR6_Filament_1.6A	100.0	Buried_Core
+281	V	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+282	L	M_Domain	Mature_Shaft	None	None	-	2.57	0.0128	0.0128	0.0	0.012				0.0128	3HR6_Filament_1.6A	100.0	Buried_Core
+283	S	M_Domain	Mature_Shaft	None	None	-	3.64	0.0235	0.0235	0.0	0.0				0.0235	3HR6_Filament_1.6A	100.0	Buried_Core
+284	V	M_Domain	Mature_Shaft	None	None	-	1.04	0.006	0.006	0.0	0.0131				0.006	3HR6_Filament_1.6A	100.0	Buried_Core
+285	Q	M_Domain	Mature_Shaft	None	None	-	32.94	0.1464	0.1464	0.0	0.0389				0.1464	3HR6_Filament_1.6A	100.0	Buried_Core
+286	L	M_Domain	Mature_Shaft	None	None	-	0.22	0.0011	0.0011	0.0	0.006				0.0011	3HR6_Filament_1.6A	100.0	Buried_Core
+287	A	M_Domain	Mature_Shaft	None	None	-	40.62	0.3149	0.3149	0.0	0.0655				0.3149	3HR6_Filament_1.6A	59.15	Exposed_Candidate
+288	G	M_Domain	Mature_Shaft	None	None	-	43.81	0.4213	0.4213	0.0	0.1499				0.4213	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+289	A	M_Domain	Mature_Shaft	None	None	-	66.33	0.5142	0.5142	0.0	0.0638				0.5142	3HR6_Filament_1.6A	94.37	Exposed_Candidate
+290	T	M_Domain	Mature_Shaft	None	None	-	14.33	0.0833	0.0833	0.0	0.0195				0.0833	3HR6_Filament_1.6A	60.56	Buried_Core
+291	L	M_Domain	Mature_Shaft	None	None	-	22.1	0.11	0.11	0.0	0.012				0.11	3HR6_Filament_1.6A	100.0	Buried_Core
+292	Q	M_Domain	Mature_Shaft	None	None	-	102.22	0.4543		0.0	0.2141					3HR6_Filament_1.6A	60.56	Unmodeled_Flexible_Loop
+293	S	M_Domain	Mature_Shaft	None	None	-	36.87	0.2379	0.2379	0.0	0.064				0.2379	3HR6_Filament_1.6A	60.56	Exposed_Candidate
+294	L	M_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+295	D	M_Domain	Mature_Shaft	None	None	-	37.61	0.1949	0.1949	0.0	0.0944				0.1949	3HR6_Filament_1.6A	92.96	Buried_Core
+296	Q	M_Domain	Mature_Shaft	None	None	-	134.27	0.5968	0.5968	0.0	0.4452				0.5968	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+297	H	M_Domain	Mature_Shaft	None	None	-	45.55	0.2033	0.2033	0.0	0.0244				0.2033	3HR6_Filament_1.6A	95.77	Exposed_Candidate
+298	K	M_Domain	Mature_Shaft	None	None	-	102.51	0.4344	0.4344	0.0	0.1985				0.4344	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+299	D	M_Domain	Mature_Shaft	None	None	-	98.46	0.5101	0.5101	0.0	0.166				0.5101	3HR6_Filament_1.6A	69.01	Exposed_Candidate
+300	Q	M_Domain	Mature_Shaft	None	None	-	63.47	0.2821	0.2821	0.0	0.0877				0.2821	3HR6_Filament_1.6A	69.01	Exposed_Candidate
+301	E	M_Domain	Mature_Shaft	None	None	-	53.74	0.241	0.241	0.0	0.0				0.241	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+302	L	M_Domain	Mature_Shaft	None	None	-	0.58	0.0029	0.0029	0.0	0.006				0.0029	3HR6_Filament_1.6A	98.59	Buried_Core
+303	V	M_Domain	Mature_Shaft	None	None	-	18.35	0.1055	0.1055	0.0	0.0				0.1055	3HR6_Filament_1.6A	100.0	Buried_Core
+304	V	M_Domain	Mature_Shaft	None	None	-	3.77	0.0217	0.0217	0.0	0.0347				0.0217	3HR6_Filament_1.6A	100.0	Buried_Core
+305	E	M_Domain	Mature_Shaft	None	None	-	39.46	0.177	0.177	0.0	0.0192				0.177	3HR6_Filament_1.6A	98.59	Buried_Core
+306	F	M_Domain	Mature_Shaft	None	None	-	0.82	0.0034	0.0034	0.0	0.0145				0.0034	3HR6_Filament_1.6A	100.0	Buried_Core
+307	E	M_Domain	Mature_Shaft	None	None	-	22.58	0.1012	0.1012	0.0	0.0				0.1012	3HR6_Filament_1.6A	100.0	Buried_Core
+308	A	M_Domain	Mature_Shaft	None	None	-	1.04	0.008	0.008	0.0	0.0				0.008	3HR6_Filament_1.6A	100.0	Buried_Core
+309	P	M_Domain	Mature_Shaft	None	None	-	49.66	0.3123	0.3123	0.0	0.0076				0.3123	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+310	V	M_Domain	Mature_Shaft	None	None	-	1.42	0.0082	0.0082	0.0	0.0				0.0082	3HR6_Filament_1.6A	100.0	Buried_Core
+311	T	M_Domain	Mature_Shaft	None	None	-	66.71	0.3878	0.3878	0.0	0.0				0.3878	3HR6_Filament_1.6A	84.51	Exposed_Candidate
+312	K	M_Domain	Mature_Shaft	None	None	-	110.47	0.4681	0.4681	0.0	0.0241				0.4681	3HR6_Filament_1.6A	92.96	Exposed_Candidate
+313	Q	M_Domain	Mature_Shaft	None	None	-	36.11	0.1605	0.1605	0.0	0.0048				0.1605	3HR6_Filament_1.6A	100.0	Buried_Core
+314	P	M_Domain	Mature_Shaft	None	None	-	0.19	0.0012	0.0012	0.0	0.0				0.0012	3HR6_Filament_1.6A	100.0	Buried_Core
+315	E	M_Domain	Mature_Shaft	None	None	-	167.55	0.7513	0.6852	0.0661	0.4836				0.6852	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+316	N	M_Domain	Mature_Shaft	None	None	-	81.62	0.4186	0.4186	0.0	0.0876				0.4186	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+317	G	M_Domain	Mature_Shaft	None	None	-	0.06	0.0005	0.0005	0.0	0.0				0.0005	3HR6_Filament_1.6A	98.59	Buried_Core
+318	Q	M_Domain	Mature_Shaft	None	None	-	19.3	0.0858	0.0858	0.0	0.0				0.0858	3HR6_Filament_1.6A	100.0	Buried_Core
+319	L	M_Domain	Mature_Shaft	None	None	-	0.04	0.0002	0.0002	0.0	0.0				0.0002	3HR6_Filament_1.6A	100.0	Buried_Core
+320	D	M_Domain	Mature_Shaft	None	None	-	58.94	0.3054	0.3054	0.0	0.0				0.3054	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+321	N	M_Domain	Mature_Shaft	None	Intradomain_Isopeptide_M_Asn321	-	4.1	0.021	0.021	0.0	0.0				0.021	3HR6_Filament_1.6A	100.0	Buried_Core
+322	Q	M_Domain	Mature_Shaft	None	None	-	30.9	0.1373	0.1373	0.0	0.0333				0.1373	3HR6_Filament_1.6A	100.0	Buried_Core
+323	A	M_Domain	Mature_Shaft	None	None	-	0.02	0.0001	0.0001	0.0	0.0				0.0001	3HR6_Filament_1.6A	100.0	Buried_Core
+324	W	M_Domain	Mature_Shaft	None	None	-	21.55	0.0756	0.0756	0.0	0.0339				0.0756	3HR6_Filament_1.6A	94.37	Buried_Core
+325	V	M_Domain	Mature_Shaft	None	None	-	0.03	0.0002	0.0002	0.0	0.0				0.0002	3HR6_Filament_1.6A	98.59	Buried_Core
+326	L	M_Domain	Mature_Shaft	None	None	-	0.37	0.0019	0.0019	0.0	0.0				0.0019	3HR6_Filament_1.6A	100.0	Buried_Core
+327	P	M_Domain	Mature_Shaft	None	None	-	3.97	0.025	0.025	0.0	0.0				0.025	3HR6_Filament_1.6A	100.0	Buried_Core
+328	S	M_Domain	Mature_Shaft	None	None	-	14.09	0.0909	0.0909	0.0	0.0				0.0909	3HR6_Filament_1.6A	97.18	Buried_Core
+329	N	M_Domain	Mature_Shaft	None	None	-	39.46	0.2024	0.2024	0.0	0.0055				0.2024	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+330	P	M_Domain	Mature_Shaft	None	None	-	26.78	0.1684	0.1684	0.0	0.027				0.1684	3HR6_Filament_1.6A	95.77	Buried_Core
+331	T	M_Domain	Mature_Shaft	None	None	-	153.0	0.8895	0.8895	0.0	0.6881				0.8895	3HR6_Filament_1.6A	85.92	Exposed_Candidate
+332	A	M_Domain	Mature_Shaft	None	None	-	74.92	0.5808	0.5808	0.0	0.2517				0.5808	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+333	Q	M_Domain	Mature_Shaft	None	None	-	116.39	0.5173	0.5173	0.0	0.1671				0.5173	3HR6_Filament_1.6A	69.01	Exposed_Candidate
+334	W	M_Domain	Mature_Shaft	None	None	-	14.87	0.0522	0.0522	0.0	0.0				0.0522	3HR6_Filament_1.6A	100.0	Buried_Core
+335	D	M_Domain	Mature_Shaft	None	None	-	21.85	0.1132	0.1132	0.0	0.0167				0.1132	3HR6_Filament_1.6A	100.0	Buried_Core
+336	P	M_Domain	Mature_Shaft	None	None	-	5.81	0.0365	0.0365	0.0	0.0				0.0365	3HR6_Filament_1.6A	100.0	Buried_Core
+337	E	M_Domain	Mature_Shaft	None	None	-	63.41	0.2843	0.2843	0.0	0.1779				0.2843	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+338	E	M_Domain	Mature_Shaft	None	None	-	96.63	0.4333	0.4333	0.0	0.1586				0.4333	3HR6_Filament_1.6A	29.58	Exposed_Candidate
+339	S	M_Domain	Mature_Shaft	None	None	-	105.47	0.6805	0.6805	0.0	0.6408				0.6805	3HR6_Filament_1.6A	47.89	Exposed_Candidate
+340	G	M_Domain	Mature_Shaft	None	None	-	47.57	0.4574	0.4574	0.0	0.411				0.4574	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+341	D	M_Domain	Mature_Shaft	None	None	-	126.54	0.6556	0.6556	0.0	0.6558				0.6556	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+342	A	M_Domain	Mature_Shaft	None	None	-	92.16	0.7144	0.7144	0.0	0.5985				0.7144	3HR6_Filament_1.6A	73.24	Exposed_Candidate
+343	A	M_Domain	Mature_Shaft	None	None	-	15.35	0.119	0.119	0.0	0.0				0.119	3HR6_Filament_1.6A	97.18	Buried_Core
+344	L	M_Domain	Mature_Shaft	None	None	-	55.88	0.278	0.278	0.0	0.0661				0.278	3HR6_Filament_1.6A	90.14	Exposed_Candidate
+345	R	M_Domain	Mature_Shaft	None	None	-	88.56	0.3232	0.3232	0.0	0.1006				0.3232	3HR6_Filament_1.6A	73.24	Exposed_Candidate
+346	G	M_Domain	Mature_Shaft	None	None	-	1.14	0.011	0.011	0.0	0.0				0.011	3HR6_Filament_1.6A	98.59	Buried_Core
+347	M	M_Domain	Mature_Shaft	None	None	-	24.12	0.1077	0.1077	0.0	0.0115				0.1077	3HR6_Filament_1.6A	61.97	Buried_Core
+348	P	M_Domain	Mature_Shaft	None	None	-	28.62	0.18	0.18	0.0	0.0				0.18	3HR6_Filament_1.6A	63.38	Buried_Core
+349	S	M_Domain	Mature_Shaft	None	None	-	1.86	0.012	0.012	0.0	0.0				0.012	3HR6_Filament_1.6A	100.0	Buried_Core
+350	S	M_Domain	Mature_Shaft	None	None	-	4.41	0.0285	0.0285	0.0	0.0				0.0285	3HR6_Filament_1.6A	100.0	Buried_Core
+351	R	M_Domain	Mature_Shaft	None	None	-	147.11	0.5369	0.5369	0.0	0.2056				0.5369	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+352	V	C_Domain	Mature_Shaft	None	None	-	0.48	0.0028	0.0028	0.0	0.0				0.0028	3HR6_Filament_1.6A	100.0	Buried_Core
+353	S	C_Domain	Mature_Shaft	None	None	-	13.15	0.0849	0.0849	0.0	0.0				0.0849	3HR6_Filament_1.6A	100.0	Buried_Core
+354	S	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+355	K	C_Domain	Mature_Shaft	None	None	-	7.65	0.0324	0.0324	0.0	0.0				0.0324	3HR6_Filament_1.6A	100.0	Buried_Core
+356	F	C_Domain	Mature_Shaft	None	None	-	0.2	0.0008	0.0008	0.0	0.0				0.0008	3HR6_Filament_1.6A	59.15	Buried_Core
+357	G	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+358	Q	C_Domain	Mature_Shaft	None	None	-	28.35	0.126	0.126	0.0	0.0243				0.126	3HR6_Filament_1.6A	100.0	Buried_Core
+359	I	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+360	T	C_Domain	Mature_Shaft	None	None	-	23.91	0.139	0.139	0.0	0.014				0.139	3HR6_Filament_1.6A	100.0	Buried_Core
+361	I	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+362	E	C_Domain	Mature_Shaft	None	None	-	35.96	0.1612	0.1612	0.0	0.0913				0.1612	3HR6_Filament_1.6A	59.15	Buried_Core
+363	K	C_Domain	Mature_Shaft	None	Intradomain_Isopeptide_C_Lys363	-	6.72	0.0285	0.0285	0.0	0.0				0.0285	3HR6_Filament_1.6A	100.0	Buried_Core
+364	S	C_Domain	Mature_Shaft	None	None	-	26.28	0.1696	0.1696	0.0	0.0441				0.1696	3HR6_Filament_1.6A	59.15	Buried_Core
+365	F	C_Domain	Mature_Shaft	None	None	-	0.38	0.0016	0.0	0.0016	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+366	D	C_Domain	Mature_Shaft	None	None	-	62.26	0.3226	0.2749	0.0477	0.259				0.2749	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+367	G	C_Domain	Mature_Shaft	None	None	-	60.6	0.5827	0.5769	0.0058	0.5722				0.5769	3HR6_Filament_1.6A	94.37	Exposed_Candidate
+368	N	C_Domain	Mature_Shaft	None	None	-	89.87	0.4609	0.0435	0.4174	0.1739				0.0435	3HR6_Filament_1.6A	77.46	Excluded_Pilus_Junction
+369	T	C_Domain	Mature_Shaft	None	None	-	91.76	0.5335	0.3294	0.2041	0.113				0.3294	3HR6_Filament_1.6A	97.18	Excluded_Pilus_Junction
+370	P	C_Domain	Mature_Shaft	None	None	-	2.47	0.0155	0.0023	0.0132	0.0				0.0023	3HR6_Filament_1.6A	100.0	Buried_Core
+371	G	C_Domain	Mature_Shaft	None	None	-	25.82	0.2483	0.0131	0.2352	0.0697				0.0131	3HR6_Filament_1.6A	61.97	Excluded_Pilus_Junction
+372	A	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	89.72	0.6955	0.0955	0.6	0.5814				0.0955	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+373	D	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	127.09	0.6585	0.2461	0.4124	0.4035				0.2461	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+374	R	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	60.42	0.2205	0.0772	0.1433	0.093				0.0772	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+375	T	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	61.31	0.3565		0.0	0.1326					3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+376	A	C_Domain	Mature_Shaft	C_PQ_Interface_Loop	None	-	0.31	0.0024	0.0024	0.0	0.0				0.0024	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+377	T	C_Domain	Mature_Shaft	None	None	-	15.21	0.0884	0.0863	0.0021	0.0				0.0863	3HR6_Filament_1.6A	100.0	Buried_Core
+378	F	C_Domain	Mature_Shaft	None	None	-	0.13	0.0006	0.0006	0.0	0.0				0.0006	3HR6_Filament_1.6A	100.0	Buried_Core
+379	Q	C_Domain	Mature_Shaft	None	None	-	36.47	0.1621	0.1621	0.0	0.0583				0.1621	3HR6_Filament_1.6A	98.59	Buried_Core
+380	L	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+381	H	C_Domain	Mature_Shaft	None	None	-	12.98	0.058	0.058	0.0	0.0				0.058	3HR6_Filament_1.6A	100.0	Buried_Core
+382	R	C_Domain	Mature_Shaft	None	None	-	11.44	0.0418	0.0418	0.0	0.0				0.0418	3HR6_Filament_1.6A	100.0	Buried_Core
+383	C	C_Domain	Mature_Shaft	None	Disulfide_Cys383	-	0.23	0.0014	0.053	0.0	0.0				0.053	3HR6_Filament_1.6A	100.0	Buried_Core
+384	E	C_Domain	Mature_Shaft	None	None	-	72.03	0.323	0.323	0.0	0.0632				0.323	3HR6_Filament_1.6A	57.75	Exposed_Candidate
+385	A	C_Domain	Mature_Shaft	None	None	-	93.46	0.7245	0.7245	0.0	0.2942				0.7245	3HR6_Filament_1.6A	66.2	Exposed_Candidate
+386	D	C_Domain	Mature_Shaft	None	None	-	121.95	0.6318	0.6318	0.0	0.3085				0.6318	3HR6_Filament_1.6A	94.37	Exposed_Candidate
+387	G	C_Domain	Mature_Shaft	None	None	-	18.6	0.1788	0.1788	0.0	0.08				0.1788	3HR6_Filament_1.6A	100.0	Buried_Core
+388	S	C_Domain	Mature_Shaft	None	None	-	53.79	0.347	0.347	0.0	0.1005				0.347	3HR6_Filament_1.6A	61.97	Exposed_Candidate
+389	L	C_Domain	Mature_Shaft	None	None	-	72.21	0.3593	0.3593	0.0	0.024				0.3593	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+390	V	C_Domain	Mature_Shaft	None	None	-	15.1	0.0868	0.0868	0.0	0.0				0.0868	3HR6_Filament_1.6A	100.0	Buried_Core
+391	K	C_Domain	Mature_Shaft	None	None	-	186.46	0.7901	0.7901	0.0	0.45				0.7901	3HR6_Filament_1.6A	59.15	Exposed_Candidate
+392	S	C_Domain	Mature_Shaft	None	None	-	101.26	0.6533	0.6533	0.0	0.4073				0.6533	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+393	D	C_Domain	Mature_Shaft	None	None	-	22.82	0.1182	0.1182	0.0	0.0				0.1182	3HR6_Filament_1.6A	98.59	Buried_Core
+394	P	C_Domain	Mature_Shaft	None	None	-	75.0	0.4717	0.4717	0.0	0.0				0.4717	3HR6_Filament_1.6A	60.56	Exposed_Candidate
+395	P	C_Domain	Mature_Shaft	None	None	-	51.27	0.3225	0.3225	0.0	0.0532				0.3225	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+396	I	C_Domain	Mature_Shaft	None	None	-	3.67	0.0186	0.0186	0.0	0.0				0.0186	3HR6_Filament_1.6A	100.0	Buried_Core
+397	S	C_Domain	Mature_Shaft	None	None	-	28.83	0.186	0.186	0.0	0.0				0.186	3HR6_Filament_1.6A	98.59	Buried_Core
+398	L	C_Domain	Mature_Shaft	None	None	-	5.61	0.0279	0.0279	0.0	0.0				0.0279	3HR6_Filament_1.6A	100.0	Buried_Core
+399	D	C_Domain	Mature_Shaft	None	None	-	91.26	0.4729	0.4729	0.0	0.1665				0.4729	3HR6_Filament_1.6A	54.93	Exposed_Candidate
+400	G	C_Domain	Mature_Shaft	None	None	-	52.76	0.5073	0.5073	0.0	0.1868				0.5073	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+401	K	C_Domain	Mature_Shaft	None	None	-	130.72	0.5539	0.5539	0.0	0.2923				0.5539	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+402	Q	C_Domain	Mature_Shaft	None	None	-	85.81	0.3814	0.5073	0.0	0.2636				0.5073	3HR6_Filament_1.6A	91.55	Exposed_Candidate
+403	E	C_Domain	Mature_Shaft	None	None	-	91.54	0.4105	0.4105	0.0	0.1088				0.4105	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+404	F	C_Domain	Mature_Shaft	None	None	-	20.92	0.0872	0.0872	0.0	0.0				0.0872	3HR6_Filament_1.6A	100.0	Buried_Core
+405	V	C_Domain	Mature_Shaft	None	None	-	76.3	0.4385	0.4385	0.0	0.0062				0.4385	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+406	T	C_Domain	Mature_Shaft	None	None	-	5.01	0.0292	0.0292	0.0	0.0				0.0292	3HR6_Filament_1.6A	100.0	Buried_Core
+407	G	C_Domain	Mature_Shaft	None	None	-	29.19	0.2807	0.2807	0.0	0.0				0.2807	3HR6_Filament_1.6A	64.79	Exposed_Candidate
+408	Q	C_Domain	Mature_Shaft	None	None	-	115.43	0.513	0.3205	0.1925	0.1686				0.3205	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+409	D	C_Domain	Mature_Shaft	None	None	-	95.33	0.4939	0.4939	0.0	0.0576				0.4939	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+410	G	C_Domain	Mature_Shaft	None	None	-	0.17	0.0016	0.0016	0.0	0.0				0.0016	3HR6_Filament_1.6A	100.0	Buried_Core
+411	K	C_Domain	Mature_Shaft	None	None	-	87.99	0.3728	0.3728	0.0	0.1739				0.3728	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+412	A	C_Domain	Mature_Shaft	None	None	-	6.76	0.0524	0.0524	0.0	0.0				0.0524	3HR6_Filament_1.6A	100.0	Buried_Core
+413	V	C_Domain	Mature_Shaft	None	None	-	76.72	0.4409	0.4409	0.0	0.0278				0.4409	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+414	L	C_Domain	Mature_Shaft	None	None	-	0.1	0.0005	0.0005	0.0	0.0				0.0005	3HR6_Filament_1.6A	100.0	Buried_Core
+415	S	C_Domain	Mature_Shaft	None	None	-	39.77	0.2566	0.2566	0.0	0.0078				0.2566	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+416	G	C_Domain	Mature_Shaft	None	None	-	0.24	0.0023	0.0023	0.0	0.0				0.0023	3HR6_Filament_1.6A	100.0	Buried_Core
+417	I	C_Domain	Mature_Shaft	None	None	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+418	H	C_Domain	Mature_Shaft	None	None	-	2.89	0.0129	0.0129	0.0	0.0				0.0129	3HR6_Filament_1.6A	100.0	Buried_Core
+419	L	C_Domain	Mature_Shaft	None	None	-	3.44	0.0171	0.0171	0.0	0.0				0.0171	3HR6_Filament_1.6A	100.0	Buried_Core
+420	G	C_Domain	Mature_Shaft	None	None	-	0.31	0.003	0.003	0.0	0.0				0.003	3HR6_Filament_1.6A	100.0	Buried_Core
+421	T	C_Domain	Mature_Shaft	None	None	-	7.78	0.0452	0.0452	0.0	0.0				0.0452	3HR6_Filament_1.6A	100.0	Buried_Core
+422	L	C_Domain	Mature_Shaft	None	None	-	30.17	0.1501	0.1501	0.0	0.0				0.1501	3HR6_Filament_1.6A	100.0	Buried_Core
+423	Q	C_Domain	Mature_Shaft	None	None	-	15.38	0.0684	0.1287	0.0	0.0097				0.1287	3HR6_Filament_1.6A	100.0	Buried_Core
+424	L	C_Domain	Mature_Shaft	None	None	-	17.95	0.0893	0.0893	0.0	0.0				0.0893	3HR6_Filament_1.6A	100.0	Buried_Core
+425	E	C_Domain	Mature_Shaft	None	None	-	70.52	0.3163	0.3163	0.0	0.1851				0.3163	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+426	S	C_Domain	Mature_Shaft	None	None	-	117.61	0.7588	0.7588	0.0	0.4928				0.7588	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+427	N	C_Domain	Mature_Shaft	None	None	-	134.1	0.6877	0.6877	0.0	0.4509				0.6877	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+428	V	C_Domain	Mature_Shaft	None	None	-	85.46	0.4911	0.4793	0.0118	0.3817				0.4793	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+429	M	C_Domain	Mature_Shaft	None	None	-	74.4	0.3321	0.3321	0.0	0.043				0.3321	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+430	K	C_Domain	Mature_Shaft	None	None	-	101.86	0.4316		0.0	0.2974					3HR6_Filament_1.6A	100.0	Unmodeled_Flexible_Loop
+431	Y	C_Domain	Mature_Shaft	None	None	-	31.99	0.1216	0.1216	0.0	0.0341				0.1216	3HR6_Filament_1.6A	100.0	Buried_Core
+432	T	C_Domain	Mature_Shaft	None	None	-	58.87	0.3423	0.3423	0.0	0.1622				0.3423	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+433	D	C_Domain	Mature_Shaft	None	None	-	58.74	0.3044	0.3044	0.0	0.0				0.3044	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+434	A	C_Domain	Mature_Shaft	None	None	-	29.53	0.2289	0.2289	0.0	0.0				0.2289	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+435	W	C_Domain	Mature_Shaft	None	None	-	4.68	0.0164	0.0164	0.0	0.0				0.0164	3HR6_Filament_1.6A	100.0	Buried_Core
+436	A	C_Domain	Mature_Shaft	None	None	-	69.13	0.5359	0.5359	0.0	0.2277				0.5359	3HR6_Filament_1.6A	91.55	Exposed_Candidate
+437	G	C_Domain	Mature_Shaft	None	None	-	77.54	0.7455	0.7455	0.0	0.057				0.7455	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+438	K	C_Domain	Mature_Shaft	None	None	-	99.85	0.4231	0.4231	0.0	0.1438				0.4231	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+439	G	C_Domain	Mature_Shaft	None	None	-	15.67	0.1507	0.1507	0.0	0.0				0.1507	3HR6_Filament_1.6A	100.0	Buried_Core
+440	T	C_Domain	Mature_Shaft	None	None	-	71.88	0.4179	0.4179	0.0	0.0983				0.4179	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+441	E	C_Domain	Mature_Shaft	None	None	-	42.82	0.192	0.192	0.0	0.113				0.192	3HR6_Filament_1.6A	60.56	Buried_Core
+442	F	C_Domain	Mature_Shaft	None	None	-	1.23	0.0051	0.0051	0.0	0.0				0.0051	3HR6_Filament_1.6A	100.0	Buried_Core
+443	C	C_Domain	Mature_Shaft	None	Disulfide_Cys443	-	0.0	0.0	0.0	0.0	0.0				0.0	3HR6_Filament_1.6A	100.0	Buried_Core
+444	L	C_Domain	Mature_Shaft	None	None	-	0.26	0.0013	0.0013	0.0	0.0053				0.0013	3HR6_Filament_1.6A	100.0	Buried_Core
+445	V	C_Domain	Mature_Shaft	None	None	-	35.2	0.2023	0.1898	0.0125	0.0347				0.1898	3HR6_Filament_1.6A	100.0	Buried_Core
+446	E	C_Domain	Mature_Shaft	None	E_Box_Catalytic_Glu446	-	8.14	0.0365	0.0058	0.0307	0.0336				0.0058	3HR6_Filament_1.6A	100.0	Buried_Core
+447	T	C_Domain	Mature_Shaft	None	None	-	62.01	0.3605	0.2806	0.0799	0.1394				0.2806	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+448	A	C_Domain	Mature_Shaft	None	None	-	43.32	0.3358	0.0629	0.2729	0.1591				0.0629	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+449	T	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	32.6	0.1895	0.0276	0.1619	0.1857				0.0276	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+450	A	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	9.79	0.0759	0.0348	0.0411	0.0426				0.0348	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+451	S	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	111.44	0.719	0.4925	0.2265	0.5258				0.4925	3HR6_Filament_1.6A	61.97	Excluded_Pilus_Junction
+452	G	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	63.94	0.6148	0.366	0.2488	0.4485				0.366	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+453	Y	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	26.46	0.1006	0.0334	0.0672	0.0733				0.0334	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+454	E	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	110.21	0.4942	0.2345	0.2597	0.2957				0.2345	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+455	L	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	87.27	0.4342	0.0128	0.4214	0.3647				0.0128	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+456	L	C_Domain	Mature_Shaft	C_UV_Interface_Loop	None	-	45.27	0.2252	0.1969	0.0283	0.0794				0.1969	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+457	P	C_Domain	Mature_Shaft	None	None	-	133.71	0.8409	0.4252	0.4157	0.6157				0.4252	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+458	K	C_Domain	Mature_Shaft	None	None	-	159.14	0.6743	0.4115	0.2628	0.5346				0.4115	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+459	P	C_Domain	Mature_Shaft	None	None	-	31.47	0.1979	0.1979	0.0	0.0304				0.1979	3HR6_Filament_1.6A	98.59	Buried_Core
+460	V	C_Domain	Mature_Shaft	None	None	-	37.98	0.2183	0.2183	0.0	0.0069				0.2183	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+461	I	C_Domain	Mature_Shaft	None	None	-	72.29	0.367	0.367	0.0	0.1287				0.367	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+462	V	C_Domain	Mature_Shaft	None	None	-	1.91	0.011	0.011	0.0	0.0				0.011	3HR6_Filament_1.6A	100.0	Buried_Core
+463	K	C_Domain	Mature_Shaft	None	None	-	151.78	0.6431		0.0	0.3745					3HR6_Filament_1.6A	100.0	Unmodeled_Flexible_Loop
+464	L	C_Domain	Mature_Shaft	None	None	-	5.0	0.0249	0.0249	0.0	0.0				0.0249	3HR6_Filament_1.6A	100.0	Buried_Core
+465	E	C_Domain	Mature_Shaft	None	None	-	117.27	0.5259	0.5259	0.0	0.0913				0.5259	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+466	A	C_Domain	Mature_Shaft	None	None	-	8.18	0.0634	0.0634	0.0	0.0				0.0634	3HR6_Filament_1.6A	100.0	Buried_Core
+467	N	C_Domain	Mature_Shaft	None	None	-	72.37	0.3711	0.3711	0.0	0.0634				0.3711	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+468	E	C_Domain	Mature_Shaft	None	None	-	111.76	0.5012	0.445	0.0562	0.2408				0.445	3HR6_Filament_1.6A	87.32	Exposed_Candidate
+469	S	C_Domain	Mature_Shaft	None	None	-	83.88	0.5411	0.5411	0.0	0.2197				0.5411	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+470	T	C_Domain	Mature_Shaft	None	None	-	17.27	0.1004	0.1004	0.0	0.0				0.1004	3HR6_Filament_1.6A	100.0	Buried_Core
+471	N	C_Domain	Mature_Shaft	None	None	-	108.24	0.5551	0.5551	0.0	0.241				0.5551	3HR6_Filament_1.6A	98.59	Exposed_Candidate
+472	V	C_Domain	Mature_Shaft	None	None	-	98.16	0.5642	0.5642	0.0	0.2568				0.5642	3HR6_Filament_1.6A	91.55	Exposed_Candidate
+473	L	C_Domain	Mature_Shaft	None	None	-	28.98	0.1442	0.1442	0.0	0.0				0.1442	3HR6_Filament_1.6A	100.0	Buried_Core
+474	V	C_Domain	Mature_Shaft	None	None	-	26.5	0.1523	0.1523	0.0	0.0				0.1523	3HR6_Filament_1.6A	100.0	Buried_Core
+475	E	C_Domain	Mature_Shaft	None	None	-	99.15	0.4446	0.4446	0.0	0.0925				0.4446	3HR6_Filament_1.6A	66.2	Exposed_Candidate
+476	Q	C_Domain	Mature_Shaft	None	None	-	63.34	0.2815	0.2815	0.0	0.0291				0.2815	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+477	K	C_Domain	Mature_Shaft	None	None	-	117.17	0.4965	0.4965	0.0	0.2052				0.4965	3HR6_Filament_1.6A	64.79	Exposed_Candidate
+478	V	C_Domain	Mature_Shaft	None	None	-	13.71	0.0788	0.0788	0.0	0.0				0.0788	3HR6_Filament_1.6A	100.0	Buried_Core
+479	K	C_Domain	Mature_Shaft	None	None	-	143.52	0.6081	0.6081	0.0	0.2719				0.6081	3HR6_Filament_1.6A	100.0	Exposed_Candidate
+480	I	C_Domain	Mature_Shaft	None	None	-	9.98	0.0507	0.0507	0.0	0.0				0.0507	3HR6_Filament_1.6A	100.0	Buried_Core
+481	D	C_Domain	Mature_Shaft	None	None	-	52.13	0.2701	0.2701	0.0	0.1451				0.2701	3HR6_Filament_1.6A	63.38	Exposed_Candidate
+482	N	C_Domain	Mature_Shaft	None	Intradomain_Isopeptide_C_Asn482	-	0.04	0.0002	0.0002	0.0	0.0				0.0002	3HR6_Filament_1.6A	100.0	Buried_Core
+483	K	C_Domain	Mature_Shaft	C_Tail_Junction	None	-	115.23	0.4883	0.4454	0.0429	0.4107				0.4454	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+484	K	C_Domain	Mature_Shaft	C_Tail_Junction	None	-	153.06	0.6485	0.6253	0.0232	0.5208				0.6253	3HR6_Filament_1.6A	100.0	Excluded_Pilus_Junction
+485	K	C_Domain	Mature_Shaft	C_Tail_Junction	None	-				0.0						Unmodeled	100.0	Excluded_Pilus_Junction
+486	N	C_Domain	Mature_Shaft	C_Tail_Junction	None	-				0.0						Unmodeled	100.0	Excluded_Pilus_Junction
+487	A	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+488	G	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+489	F	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+490	E	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+491	L	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+492	P	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+493	L	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+494	T	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+495	G	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+496	G	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+497	S	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+498	G	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+499	R	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	85.92	Excluded_Cleaved_Signal
+500	I	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+501	A	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+502	I	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+503	T	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+504	I	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+505	G	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+506	I	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+507	V	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+508	G	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+509	L	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+510	L	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+511	V	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+512	A	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+513	L	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	98.59	Excluded_Cleaved_Signal
+514	A	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+515	S	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+516	Y	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+517	V	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+518	L	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	60.56	Excluded_Cleaved_Signal
+519	S	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+520	R	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+521	R	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+522	K	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+523	D	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	83.1	Excluded_Cleaved_Signal
+524	N	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal
+525	R	Sortase_CWSS	Cleaved	None	None	-				0.0						Unmodeled	100.0	Excluded_Cleaved_Signal

@@ -29,7 +29,7 @@ Across **1,923 public NCBI *C. diphtheriae* assemblies** (1,918 QC-passed; **1,2
 
 ## Key Phase 2 Findings (Surface & Pilus-Junction Map)
 - **Mature Shaft Monomer (`53–486`, 434 aa):** Trimmed cleaved Sec signal (`1–52`) and sortase `LPLTG` CWSS (`487–527`) from `UniProt Q6NF81`.
-- **Surface Accessibility (`3HR6` / `3HTL` / `7K7F`):** Masked **70 head-to-tail pilus-junction residues** (`AB` latch `63–86`, `Lys190` motif `180–192`, C-domain docking loops), isolating **184 unmasked surface-exposed residues (`42.4%`)** across **N-domain** (`36.4%` exposed, `93.67%` conserved), **M-domain** (`47.2%` exposed, `0` masked, `93.25%` conserved), and **C-domain** (`43.0%` exposed, `94.79%` conserved).
+- **Surface Accessibility (`3HR6` / `3HTL` / `7K7F`):** Masked **79 head-to-tail pilus-junction residues** (`AB` latch `63–86`, `Lys190` motif `180–192`, C-domain docking loops), isolating **158 unmasked surface-exposed residues (`36.4%`)** across **N-domain** (`27.9%` exposed, `93.67%` conserved), **M-domain** (`44.7%` exposed, `0` masked, `93.25%` conserved), and **C-domain** (`35.6%` exposed, `94.79%` conserved).
 
 ---
 
